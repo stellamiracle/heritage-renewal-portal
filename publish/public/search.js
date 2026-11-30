@@ -90,12 +90,13 @@
       + (s0 > 0 ? '…' : '') + hl(frag, kw) + (s1 < body.length ? '…' : '') + '</p>';
   }
   function caseFig(e) {
-    if (!e || e.type !== 'case' || !e.slug) return '';
+    if (!e || (e.type !== 'case' && e.type !== 'news') || !e.slug) return '';
     var ps = (e.photos || []).filter(function (p) { return p && p.src; });
+      var lbl = e.type === 'news' ? '原文配图' : '现场照片';
     if (ps.length) {
       var p0 = ps[0];
       return '<figure class="card-fig card-fig-photo"><img src="../' + String(p0.src).replace(/^\//, '') +
-        '" alt="' + esc(e.title) + ' 现场照片（来源发布方）" loading="lazy"><figcaption>现场照片 · 来源：' +
+        '" alt="' + esc(e.title) + ' ' + lbl + '（来源发布方）" loading="lazy"><figcaption>' + lbl + ' · 来源：' +
         esc(e.source_name || '原发布方') + '</figcaption></figure>';
     }
     return '';

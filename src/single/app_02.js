@@ -116,19 +116,21 @@
     var photoSec = '';
     var ps = (e.photos || []).filter(function (p) { return p && p.src; });
     if (ps.length) {
+      var lbl = e.type === 'news' ? '原文配图' : '现场照片';
+      var note = e.type === 'news' ? '以下为来源发布方发布的原文配图，版权归原发布方/摄影者所有，本站仅作索引展示；点击可跳转原始链接。' : '以下为来源发布方发布的现场照片，版权归原发布方/摄影者所有，本站仅作索引展示；点击可跳转原始链接。';
       var items = ps.map(function (p, i) {
-        var cap = '现场照片 ' + (i + 1) + ' / ' + ps.length + ' · 来源：' + (e.source_name || '原发布方');
+        var cap = lbl + ' ' + (i + 1) + ' / ' + ps.length + ' · 来源：' + (e.source_name || '原发布方');
         var link = p.orig ? '@LT@a href=@Q@' + E(p.orig) +
           '@Q@ target=@Q@_blank@Q@ rel=@Q@noopener@Q@@GT@原图链接@LT@/a@GT@' : '';
         return '@LT@figure class=@Q@fig photo@Q@@GT@@LT@a href=@Q@' + E(p.orig || p.src) +
           '@Q@ target=@Q@_blank@Q@ rel=@Q@noopener@Q@@GT@@LT@img src=@Q@' + p.src +
-          '@Q@ alt=@Q@' + E(e.title) + ' 现场照片 ' + (i + 1) +
+          '@Q@ alt=@Q@' + E(e.title) + ' ' + lbl + ' ' + (i + 1) +
           '@Q@ loading=@Q@lazy@Q@@GT@@LT@/img@GT@@LT@/a@GT@' +
           '@LT@figcaption@GT@' + cap + (link ? ' · ' + link : '') +
           '@LT@/figcaption@GT@@LT@/figure@GT@';
       }).join('');
-      photoSec = '@LT@section class=@Q@figs photos@Q@@GT@@LT@h2@GT@现场照片@LT@/h2@GT@' +
-        '@LT@p class=@Q@fig-note@Q@@GT@以下为来源发布方发布的现场照片，版权归原发布方/摄影者所有，本站仅作索引展示；点击可跳转原始链接。@LT@/p@GT@' +
+      photoSec = '@LT@section class=@Q@figs photos@Q@@GT@@LT@h2@GT@' + lbl + '@LT@/h2@GT@' +
+        '@LT@p class=@Q@fig-note@Q@@GT@' + note + '@LT@/p@GT@' +
         '@LT@div class=@Q@photo-grid@Q@@GT@' + items + '@LT@/div@GT@@LT@/section@GT@';
     }
     return '@LT@article class=@Q@detail@Q@@GT@' +

@@ -78,6 +78,60 @@ function slugify(type, title, date) {
 const TYPES = ['regulation', 'policy', 'case', 'news'];
 const TYPE_LABEL = { regulation: '法规', policy: '政策', case: '案例', news: '动态' };
 
+/* Photo manifest overlay (read-only): public/photos/manifest.json is the single
+   source of truth for photos. It is merged by slug at read time only and is
+   never written into data/portal.db. */
+const PHOTO_MANIFEST_FILE = path.join(__dirname, '..', 'public', 'photos', 'manifest.json');
+let photoManifestCache = null;
+function photoManifest() {
+  if (photoManifestCache) return photoManifestCache;
+  let obj = {};
+  try {
+    obj = JSON.parse(fs.readFileSync(PHOTO_MANIFEST_FILE, 'utf8')) || {};
+  } catch (e) { obj = {}; }
+  photoManifestCache = obj;
+  return obj;
+}
+function manifestPhotos(slug) {
+  const m = photoManifest();
+  const ent = m && m[slug];
+  if (!ent || !Array.isArray(ent.photos)) return [];
+  return ent.photos.filter(function (p) { return p && p.src; });
+}
+function photoKey(src) {
+  const s = String(src || '').split('?')[0];
+  const parts = s.split('/');
+  return parts[parts.length - 1] || s;
+}
+function mergePhotos(slug, dbPhotos) {
+  const base = Array.isArray(dbPhotos) ? dbPhotos.filter(function (p) { return p && p.src; }) : [];
+  const seen = {};
+  const out = [];
+  base.concat(manifestPhotos(slug)).forEach(function (p) {
+    const k = photoKey(p.src);
+    if (seen[k]) return;
+    seen[k] = 1;
+    out.push(p);
+  });
+  return out;
+}
+/* Manifest-only photos must never reach the database: keep the photos that
+   are already stored for this entry or explicitly supplied by the form. */
+function writablePhotos(data) {
+  const list = Array.isArray(data.photos) ? data.photos : [];
+  const cur = db.prepare('SELECT photos FROM entries WHERE slug = ?').get(data.slug || '');
+  const curSet = {};
+  pj(cur && cur.photos).forEach(function (p) { if (p && p.src) curSet[photoKey(p.src)] = 1; });
+  const manSet = {};
+  manifestPhotos(data.slug).forEach(function (p) { manSet[photoKey(p.src)] = 1; });
+  return list.filter(function (p) {
+    if (!p || !p.src) return false;
+    const k = photoKey(p.src);
+    if (curSet[k]) return true;
+    if (manSet[k]) return false;
+    return true;
+  });
+}
 function rowToEntry(r) {
   if (!r) return null;
   return {
@@ -85,7 +139,7 @@ function rowToEntry(r) {
     themes: pj(r.themes),
     tags: pj(r.tags),
     attachments: pj(r.attachments),
-    photos: pj(r.photos),
+    photos: mergePhotos(r.slug, pj(r.photos)),
     featured: !!r.featured,
     type_label: TYPE_LABEL[r.type] || r.type,
   };
@@ -147,7 +201,7 @@ function upsertEntry(data, id = null) {
     status: data.status || '现行有效', themes: j(data.themes), tags: j(data.tags),
     summary: data.summary || '', body: data.body || '',
     source_name: data.source_name || '', source_url: data.source_url || '',
-    attachments: j(data.attachments), photos: j(data.photos), featured: b(data.featured),
+    attachments: j(data.attachments), photos: j(writablePhotos(data)), featured: b(data.featured),
     visibility: data.visibility || 'public', author: data.author || '',
     lat: data.lat == null || data.lat === '' ? null : Number(data.lat),
     lon: data.lon == null || data.lon === '' ? null : Number(data.lon),
@@ -284,6 +338,7 @@ module.exports = {
   db, dbPath: path.join(DATA_DIR, 'portal.db'), UPLOAD_DIR, DATA_DIR,
   nowISO, TYPES, TYPE_LABEL, slugify,
   getEntry, listEntries, countEntries, upsertEntry, deleteEntry, facets, stats,
+  writablePhotos, mergePhotos,
   inboxAdd, inboxList, inboxSetStatus,
   getSetting, setSetting, hashPassword, verifyPassword, ensureAdmin,
   createSession, getSession, destroySession, audit,

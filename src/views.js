@@ -83,27 +83,30 @@ function statusBadge(s) {
 }
 
 function caseFigure(e, mode) {
-  if (!e || e.type !== 'case' || !e.slug) return '';
+  if (!e || (e.type !== 'case' && e.type !== 'news') || !e.slug) return '';
   const photos = (Array.isArray(e.photos) ? e.photos : []).filter(function (p) { return p && p.src; });
+  const isNews = e.type === 'news';
+  const figLabel = isNews ? '原文配图' : '现场照片';
+  const figNote = isNews ? '以下为来源发布方发布的原文配图，版权归原发布方/摄影者所有，本站仅作索引展示；点击可跳转原始链接。' : '以下为来源发布方发布的现场照片，版权归原发布方/摄影者所有，本站仅作索引展示；点击可跳转原始链接。';
   if (mode === 'card') {
     if (photos.length) {
       const p0 = photos[0];
       return '<figure class="card-fig card-fig-photo"><img src="' + E(p0.src) + '" alt="' + E(e.title) +
-        ' 现场照片（来源发布方）" loading="lazy"><figcaption>现场照片 · 来源：' +
+        ' ' + figLabel + '（来源发布方）" loading="lazy"><figcaption>' + figLabel + ' · 来源：' +
         E(e.source_name || '原发布方') + '</figcaption></figure>';
     }
   }
   let photoSec = '';
   if (photos.length) {
     const items = photos.map(function (p, i) {
-      const cap = '现场照片 ' + (i + 1) + ' / ' + photos.length + ' · 来源：' + (e.source_name || '原发布方');
+      const cap = figLabel + ' ' + (i + 1) + ' / ' + photos.length + ' · 来源：' + (e.source_name || '原发布方');
       const link = p.orig ? '<a href="' + E(p.orig) + '" target="_blank" rel="noopener">原图链接</a>' : '';
       return '<figure class="fig photo"><a href="' + E(p.orig || p.src) + '" target="_blank" rel="noopener">' +
-        '<img src="' + E(p.src) + '" alt="' + E(e.title) + ' 现场照片 ' + (i + 1) +
+        '<img src="' + E(p.src) + '" alt="' + E(e.title) + ' ' + figLabel + ' ' + (i + 1) +
         '" loading="lazy"></a><figcaption>' + E(cap) + (link ? ' · ' + link : '') + '</figcaption></figure>';
     }).join('');
-    photoSec = '<section class="figs photos"><h2>现场照片</h2>' +
-      '<p class="fig-note">以下为来源发布方发布的现场照片，版权归原发布方/摄影者所有，本站仅作索引展示；点击可跳转原始链接。</p>' +
+    photoSec = '<section class="figs photos"><h2>' + figLabel + '</h2>' +
+      '<p class="fig-note">' + figNote + '</p>' +
       '<div class="photo-grid">' + items + '</div></section>';
   }
   return mode === 'card' ? '' : photoSec;

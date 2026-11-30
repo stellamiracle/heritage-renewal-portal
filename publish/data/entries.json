@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T06:28:28.193Z",
+  "generated_at": "2026-11-30T04:34:23.429Z",
   "count": 141,
   "entries": [
     {
@@ -31,7 +31,71 @@
       "lat": null,
       "lon": null,
       "wh_id": null,
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/news-20261118-7a61b473/01.jpg",
+          "orig": "https://www.news.cn/culture/20261118/291f552d0bff434686231374098d9ea9/20261118291f552d0bff434686231374098d9ea9_2026111842673e9eedc348dbb98590ca69faae4e.jpg",
+          "w": 1024,
+          "h": 808
+        },
+        {
+          "file": "02.jpg",
+          "src": "/public/photos/news-20261118-7a61b473/02.jpg",
+          "orig": "https://www.news.cn/culture/20261118/291f552d0bff434686231374098d9ea9/20261118291f552d0bff434686231374098d9ea9_20261118598c17490ccd45a4a772587da93fc99d.jpg",
+          "w": 596,
+          "h": 1016
+        },
+        {
+          "file": "03.jpg",
+          "src": "/public/photos/news-20261118-7a61b473/03.jpg",
+          "orig": "https://www.news.cn/culture/20261118/291f552d0bff434686231374098d9ea9/20261118291f552d0bff434686231374098d9ea9_2026111827e670b9433c42c08f61ba337182f3ff.jpg",
+          "w": 1024,
+          "h": 646
+        },
+        {
+          "file": "04.jpg",
+          "src": "/public/photos/news-20261118-7a61b473/04.jpg",
+          "orig": "https://www.news.cn/culture/20261118/291f552d0bff434686231374098d9ea9/20261118291f552d0bff434686231374098d9ea9_202611180a4aa44840ab49bb98f35065407bbe1c.jpg",
+          "w": 590,
+          "h": 1004
+        },
+        {
+          "file": "05.jpg",
+          "src": "/public/photos/news-20261118-7a61b473/05.jpg",
+          "orig": "https://www.news.cn/culture/20261118/291f552d0bff434686231374098d9ea9/20261118291f552d0bff434686231374098d9ea9_20261118e5826b77cba44604b8d5026946b58818.jpg",
+          "w": 588,
+          "h": 1024
+        },
+        {
+          "file": "06.jpg",
+          "src": "/public/photos/news-20261118-7a61b473/06.jpg",
+          "orig": "https://www.news.cn/culture/20261118/291f552d0bff434686231374098d9ea9/20261118291f552d0bff434686231374098d9ea9_20261118b3fed4834bf74ac498a433817833bc69.jpg",
+          "w": 1017,
+          "h": 572
+        },
+        {
+          "file": "07.jpg",
+          "src": "/public/photos/news-20261118-7a61b473/07.jpg",
+          "orig": "https://www.news.cn/culture/20261118/291f552d0bff434686231374098d9ea9/20261118291f552d0bff434686231374098d9ea9_20261118f2b097218d4641d0b9245a54ccbad388.jpg",
+          "w": 1024,
+          "h": 614
+        },
+        {
+          "file": "08.jpg",
+          "src": "/public/photos/news-20261118-7a61b473/08.jpg",
+          "orig": "https://www.news.cn/culture/20261118/291f552d0bff434686231374098d9ea9/20261118291f552d0bff434686231374098d9ea9_20261118c6811d2698c74764a12916124bd5884b.jpg",
+          "w": 1021,
+          "h": 620
+        },
+        {
+          "file": "09.jpg",
+          "src": "/public/photos/news-20261118-7a61b473/09.jpg",
+          "orig": "https://www.news.cn/culture/20261118/291f552d0bff434686231374098d9ea9/20261118291f552d0bff434686231374098d9ea9_20261118a6cab8b64ceb430996c230218d08ff79.jpg",
+          "w": 1012,
+          "h": 692
+        }
+      ],
       "type_label": "动态"
     },
     {
@@ -175,7 +239,106 @@
       "lat": null,
       "lon": null,
       "wh_id": null,
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/news-20261113-520927a9/01.jpg",
+          "orig": "https://images.ourjiangsu.com/images/2026/11/11/202611111648491794386929122_329_b_500x281.gif",
+          "w": 500,
+          "h": 282
+        },
+        {
+          "file": "02.jpg",
+          "src": "/public/photos/news-20261113-520927a9/02.jpg",
+          "orig": "https://images.ourjiangsu.com/images/2026/11/11/202611111652441794387164390_132_b_2560x1440.jpg",
+          "w": 720,
+          "h": 406
+        },
+        {
+          "file": "03.jpg",
+          "src": "/public/photos/news-20261113-520927a9/03.jpg",
+          "orig": "https://images.ourjiangsu.com/images/2026/11/12/202611121549571794469797243_145_b_500x281.gif",
+          "w": 500,
+          "h": 282
+        },
+        {
+          "file": "04.jpg",
+          "src": "/public/photos/news-20261113-520927a9/04.jpg",
+          "orig": "https://images.ourjiangsu.com/images/2026/11/11/202611111652171794387137607_307_b_2560x1440.jpg",
+          "w": 720,
+          "h": 406
+        },
+        {
+          "file": "05.jpg",
+          "src": "/public/photos/news-20261113-520927a9/05.jpg",
+          "orig": "https://images.ourjiangsu.com/images/2026/11/11/202611111646071794386767911_723_b_1200x1200.jpg",
+          "w": 720,
+          "h": 720
+        },
+        {
+          "file": "06.jpg",
+          "src": "/public/photos/news-20261113-520927a9/06.jpg",
+          "orig": "https://images.ourjiangsu.com/images/2026/11/11/202611111453361794380016726_659_b_2560x1440.png",
+          "w": 720,
+          "h": 406
+        },
+        {
+          "file": "07.jpg",
+          "src": "/public/photos/news-20261113-520927a9/07.jpg",
+          "orig": "https://images.ourjiangsu.com/images/2026/11/11/202611111454271794380067653_685_b_2560x1440.jpg",
+          "w": 720,
+          "h": 406
+        },
+        {
+          "file": "08.jpg",
+          "src": "/public/photos/news-20261113-520927a9/08.jpg",
+          "orig": "https://images.ourjiangsu.com/images/2026/11/11/202611111502331794380553936_816_b_2560x1440.png",
+          "w": 720,
+          "h": 406
+        },
+        {
+          "file": "09.jpg",
+          "src": "/public/photos/news-20261113-520927a9/09.jpg",
+          "orig": "https://images.ourjiangsu.com/images/2026/11/11/202611111502311794380551862_185_b_2560x1440.png",
+          "w": 720,
+          "h": 406
+        },
+        {
+          "file": "10.jpg",
+          "src": "/public/photos/news-20261113-520927a9/10.jpg",
+          "orig": "https://images.ourjiangsu.com/images/2026/11/11/202611111517271794381447412_898_b_1200x1200.jpg",
+          "w": 720,
+          "h": 720
+        },
+        {
+          "file": "11.jpg",
+          "src": "/public/photos/news-20261113-520927a9/11.jpg",
+          "orig": "https://images.ourjiangsu.com/images/2026/11/11/202611111507401794380860987_673_b_2560x1440.jpg",
+          "w": 720,
+          "h": 406
+        },
+        {
+          "file": "12.jpg",
+          "src": "/public/photos/news-20261113-520927a9/12.jpg",
+          "orig": "https://images.ourjiangsu.com/images/2026/11/11/202611111615451794384945989_692_b_1200x1200.jpg",
+          "w": 720,
+          "h": 720
+        },
+        {
+          "file": "13.jpg",
+          "src": "/public/photos/news-20261113-520927a9/13.jpg",
+          "orig": "https://images.ourjiangsu.com/images/2026/11/11/202611111518431794381523149_839_b_914x1013.jpg",
+          "w": 719,
+          "h": 798
+        },
+        {
+          "file": "14.jpg",
+          "src": "/public/photos/news-20261113-520927a9/14.jpg",
+          "orig": "https://images.ourjiangsu.com/images/2026/11/11/202611111713311794388411749_487_b_3601x1280.jpg",
+          "w": 717,
+          "h": 256
+        }
+      ],
       "type_label": "动态"
     },
     {
