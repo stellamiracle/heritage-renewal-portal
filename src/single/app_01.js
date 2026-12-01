@@ -1,10 +1,10 @@
-  function figHtml(e, extraCls) {
+  function figHtml(e, extraCls, degrade) {
     if (!e || (e.type !== 'case' && e.type !== 'news')) return '';
     var ps = (e.photos || []).filter(function (p) { return p && p.src; });
     if (ps.length) {
       var p0 = ps[0];
       var lbl = e.type === 'news' ? '原文配图' : '现场照片';
-      var onerr = e.type === 'news' ? ' onerror=@Q@this.parentNode.remove()@Q@' : '';
+      var onerr = (e.type === 'news' || degrade) ? ' onerror=@Q@this.parentNode.remove()@Q@' : '';
       return '@LT@figure class=@Q@card-fig card-fig-photo' + (extraCls ? ' ' + extraCls : '') + '@Q@@GT@@LT@img src=@Q@' + p0.src +
         '@Q@ alt=@Q@' + E(e.title) + ' ' + lbl + '（来源发布方）@Q@ loading=@Q@lazy@Q@' + onerr + '@GT@' +
         '@LT@figcaption@GT@' + lbl + ' · 来源：' + E(e.source_name || '原发布方') +
@@ -34,32 +34,39 @@
       (chips ? '@LT@p class=@Q@chips@Q@@GT@' + chips + '@LT@/p@GT@' : '') + sr + '@LT@/div@GT@';
     return '@LT@article class=@Q@card card-news' + (fig ? ' card-news-hasfig' : '') + '@Q@@GT@' + body + fig + '@LT@/article@GT@';
   }
+
+  /* 案例列表卡（资料检索 · 案例板块）：单列横向列表，左文字 / 右代表图 */
+  function caseListCardHtml(e) {
+    var label = e.type_label || '案例';
+    var url = href('/entry/' + e.slug);
+    var geo = e.region ? '@LT@span class=@Q@cc-geo@Q@@GT@' + E(e.region) + '@LT@/span@GT@' : '';
+    var stc = { '现行有效': 'st-valid', '失效': 'st-void', '已废止': 'st-void', '已失效': 'st-void', '废止': 'st-void', '实施中': 'st-running', '动态': 'st-dyn', '实践报道': 'st-report', '入选典型案例': 'st-case' };
+    var st = e.status ? '@LT@span class=@Q@badge ' + (stc[e.status] || 'st-other') + '@Q@@GT@' + E(e.status) + '@LT@/span@GT@' : '';
+    var themes = (e.themes || []).slice(0, 3);
+    var cat = themes.length ? '@LT@p class=@Q@cc-cat@Q@@GT@分类：' + themes.map(function (t) { return E(t); }).join(' · ') + '@LT@/p@GT@' : '';
+    var tags = (e.tags || []).slice(0, 4);
+    var chips = tags.length ? '@LT@p class=@Q@chips@Q@@GT@' + tags.map(function (t) { return '@LT@span class=@Q@chip@Q@@GT@' + E(t) + '@LT@/span@GT@'; }).join('') + '@LT@/p@GT@' : '';
+    var sr = e.source_name ? '@LT@p class=@Q@src@Q@@GT@来源：' + E(e.source_name) + '@LT@/p@GT@' : '';
+    var fig = figHtml(e, 'card-case-fig', true);
+    var more = '@LT@p class=@Q@cc-more@Q@@GT@@LT@a href=@Q@' + href('/entry/' + e.slug) + '@Q@@GT@查看详情 →@LT@/a@GT@@LT@/p@GT@'
+    var main = '@LT@div class=@Q@card-case-main@Q@@GT@' +
+      '@LT@h3 class=@Q@cc-title@Q@@GT@@LT@a href=@Q@' + url + '@Q@@GT@' + E(e.title) + '@LT@/a@GT@@LT@/h3@GT@' +
+      '@LT@p class=@Q@cc-meta@Q@@GT@@LT@span class=@Q@tag tag-case@Q@@GT@' + E(label) + '@LT@/span@GT@' + st + geo +
+      (e.publish_date ? '@LT@time@GT@' + E(e.publish_date) + '@LT@/time@GT@' : '') + '@LT@/p@GT@' +
+      cat +
+      '@LT@p class=@Q@summary@Q@@GT@' + E(e.summary || '') + '@LT@/p@GT@' +
+      chips + sr +more + '@LT@/div@GT@';
+    return '@LT@article class=@Q@card card-case-list@Q@@GT@' + main + fig + '@LT@/article@GT@';
+  }
   function cardHtml(e, compact, inList) {
     var meta = [E(e.issuer || ''), E(e.doc_no || '')].filter(Boolean).join(' · ');
     var theme = (e.themes || []).slice(0, 3).map(function (t) {
       return '@LT@span class=@Q@chip@Q@@GT@' + E(t) + '@LT@/span@GT@';
     }).join('');
     if (e.type === 'news' && inList) return newsCardHtml(e);
+
     if (compact && e.type === 'case') {
-      var region = e.region ? '@LT@span class=@Q@cm-region@Q@@GT@' + E(e.region) + '@LT@/span@GT@' : '';
-      var kind = (e.themes || [])[0] ? '@LT@span class=@Q@cm-kind@Q@@GT@' + E(e.themes[0]) + '@LT@/span@GT@' : '';
-      var stc = { '现行有效': 'st-valid', '失效': 'st-void', '已废止': 'st-void', '已失效': 'st-void', '废止': 'st-void', '实施中': 'st-running', '动态': 'st-dyn', '实践报道': 'st-report', '入选典型案例': 'st-case' };
-      var st = e.status ? '@LT@span class=@Q@badge ' + (stc[e.status] || 'st-other') + '@Q@@GT@' + E(e.status) + '@LT@/span@GT@' : '';
-      var dt = e.publish_date ? '@LT@time@GT@' + E(e.publish_date) + '@LT@/time@GT@' : '';
-      var sr = e.source_name ? '@LT@p class=@Q@src@Q@@GT@来源：' + E(e.source_name) + '@LT@/p@GT@' : '';
-      var figC = figHtml(e) || '@LT@div class=@Q@card-nofig@Q@@GT@暂无现场照片@LT@/div@GT@';
-      return '@LT@article class=@Q@card card-case@Q@@GT@' +
-        figC +
-        '@LT@div class=@Q@card-top@Q@@GT@@LT@span class=@Q@tag tag-' + E(e.type) +
-        '@Q@@GT@' + E(e.type_label || typeLabel(e.type)) + '@LT@/span@GT@' +
-        region + kind +
-        '@LT@/div@GT@' +
-        '@LT@div class=@Q@cm-meta@Q@@GT@' + st + dt + '@LT@/div@GT@' +
-        '@LT@h3@GT@@LT@a href=@Q@' + href('/entry/' + e.slug) + '@Q@@GT@' +
-        E(e.title) + '@LT@/a@GT@@LT@/h3@GT@' +
-        '@LT@p class=@Q@summary@Q@@GT@' + E(e.summary || '') + '@LT@/p@GT@' +
-        sr +
-        '@LT@/article@GT@';
+      return caseListCardHtml(e);
     }
     return '@LT@article class=@Q@card@Q@@GT@' +
       figHtml(e) +

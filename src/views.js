@@ -82,7 +82,7 @@ function statusBadge(s) {
   return '<span class="badge ' + (map[s] || 'st-other') + '">' + E(s) + '</span>';
 }
 
-function caseFigure(e, mode, extraCls) {
+function caseFigure(e, mode, extraCls, degrade) {
   if (!e || (e.type !== 'case' && e.type !== 'news') || !e.slug) return '';
   const photos = (Array.isArray(e.photos) ? e.photos : []).filter(function (p) { return p && p.src; });
   const isNews = e.type === 'news';
@@ -92,7 +92,7 @@ function caseFigure(e, mode, extraCls) {
     if (photos.length) {
       const p0 = photos[0];
       /* 动态卡片：图片加载失败时移除整个图片区，退化为无图排版（不出现破图/空框/占位图） */
-      const onerr = isNews ? ' onerror="this.parentNode.remove()"' : '';
+      const onerr = (isNews || degrade) ? ' onerror="this.parentNode.remove()"' : '';
       return '<figure class="card-fig card-fig-photo' + (extraCls ? ' ' + extraCls : '') + '"><img src="' + E(p0.src) + '" alt="' + E(e.title) +
         ' ' + figLabel + '（来源发布方）" loading="lazy"' + onerr + '><figcaption>' + figLabel + ' · 来源：' +
         E(e.source_name || '原发布方') + '</figcaption></figure>';
@@ -139,6 +139,37 @@ function newsCard(e, fig, theme) {
   return '<article class="card card-news card-news-hasfig">' + body + fig + '</article>';
 }
 
+
+/* 案例列表卡（资料检索 · 案例板块）：单列横向列表，左文字 / 右代表图
+   左侧顺序：案例名称 → 地区·状态·日期 → 案例分类 → 简介 → 专业标签 → 来源
+   右侧：4:3 现场照片 232×174（object-fit:cover，不变形）；无图案例不输出图片元素/容器/占位，文字区占满整行
+   作用域限定 .card-case-list* 专属类，法规/政策/动态卡片不受影响 */
+function caseListCard(e, fig) {
+  const url = '/entry/' + E(e.slug);
+  const geo = e.region ? '<span class="cc-geo">' + E(e.region) + '</span>' : '';
+  const themes = (e.themes || []).slice(0, 3);
+  const cat = themes.length ? '<p class="cc-cat">分类：' + themes.map(function (t) { return E(t); }).join(' · ') + '</p>' : '';
+  const tags = (e.tags || []).slice(0, 4);
+  const chips = tags.length ? '<p class="chips">' + tags.map(function (t) { return '<span class="chip">' + E(t) + '</span>'; }).join('') + '</p>' : '';
+  const src = e.source_name ? '<p class="src">来源：' + E(e.source_name) + '</p>' : '';
+  const more = '<p class="cc-more"><a href="' + '/entry/' + E(e.slug) + '">查看详情 →</a></p>'
+  const main = [
+    '<div class="card-case-main">',
+    '<h3 class="cc-title"><a href="' + url + '">' + E(e.title) + '</a></h3>',
+    '<p class="cc-meta"><span class="tag tag-case">' + E(e.type_label || '案例') + '</span>',
+    statusBadge(e.status),
+    geo,
+    (e.publish_date ? '<time>' + E(e.publish_date) + '</time>' : ''),
+    '</p>',
+    cat,
+    '<p class="summary">' + E(e.summary || '') + '</p>',
+    chips,
+    src,
+  more,
+    '</div>',
+  ].join('');
+  return '<article class="card card-case-list">' + main + (fig || '') + '</article>';
+}
 function card(e, compact, inList) {
   const meta = [E(e.issuer || ''), e.doc_no ? E(e.doc_no) : ''].filter(Boolean).join(' · ');
   const theme = (e.themes || []).slice(0, 3).map(function (t) { return '<span class="chip">' + E(t) + '</span>'; }).join('');
@@ -146,24 +177,9 @@ function card(e, compact, inList) {
   const isNewsList = (e.type === 'news' && !!inList);
   const fig = caseFigure(e, 'card', isNewsList ? 'card-news-fig' : '');
   if (isNewsList) return newsCard(e, fig, theme);
+
   if (compact && e.type === 'case') {
-    const region = e.region ? '<span class="cm-region">' + E(e.region) + '</span>' : '';
-    const kind = (e.themes || [])[0] ? '<span class="cm-kind">' + E(e.themes[0]) + '</span>' : '';
-    const figC = fig || '<div class="card-nofig">暂无现场照片</div>';
-    return [
-      '<article class="card card-case">',
-      figC,
-      '<div class="card-top"><span class="tag tag-' + E(e.type) + '">' + E(e.type_label) + '</span>',
-      region,
-      kind, '</div>',
-      '<div class="cm-meta">',
-      statusBadge(e.status),
-      (e.publish_date ? '<time>' + E(e.publish_date) + '</time>' : ''), '</div>',
-      '<h3><a href="/entry/' + E(e.slug) + '">' + E(e.title) + '</a></h3>',
-      '<p class="summary">' + E(e.summary || '') + '</p>',
-      src,
-      '</article>',
-    ].join('');
+    return caseListCard(e, caseFigure(e, 'card', 'card-case-fig', true));
   }
   return [
   '<article class="card">',

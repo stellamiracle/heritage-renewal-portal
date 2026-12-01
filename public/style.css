@@ -971,3 +971,109 @@ body.is-case main.wrap { max-width: 1440px; }
   .card-news-hasfig .card-news-fig img { width: 112px; height: 84px; }
   .card-news-hasfig .card-news-fig figcaption { width: 112px; }
 }
+
+/* ---------- 资料检索：案例（case）卡片 · 单列横向列表（2026-12-01） ---------- */
+/* 案例浏览页由多列网格改为单列横向列表卡片：左侧案例文字（名称 / 地区·状态·日期 / 案例分类 / 简介 / 专业标签 / 来源），
+   右侧案例代表图 4:3（232×174，object-fit:cover，不变形），图片顶部与案例标题顶部对齐。
+   无图案例不输出图片元素、图片容器或占位图，左侧文字区自然占满整行。
+   作用域限定 .card-case-list* 专属类，法规 / 政策 / 动态（.card-news*）/ 活动卡片不受影响。 */
+.card-case-list {
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 22px;
+}
+.card-case-list .card-case-main {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.card-case-list .cc-title {
+  margin: 0 0 8px;
+  font-size: 17.5px;
+  line-height: 1.45;
+  font-family: var(--serif);
+  overflow-wrap: anywhere;
+}
+.card-case-list .cc-title a { color: var(--ink); }
+.card-case-list .cc-title a:hover { color: var(--accent); text-decoration: none; }
+.card-case-list .cc-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 8px;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.card-case-list .cc-meta time { margin-left: auto; }
+.card-case-list .cc-cat {
+  margin: 0 0 8px;
+  font-size: 12.5px;
+  color: var(--muted-2);
+}
+.card-case-list .card-case-main .summary {
+  font-size: 13.5px;
+  line-height: 1.75;
+  color: var(--ink-2);
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.card-case-list .card-case-main .chips { margin: 10px 0 0; }
+.card-case-list .card-case-main .src { margin: 10px 0 0; font-size: 12px; }
+.card-case-list .card-case-fig {
+  flex: 0 0 232px;
+  width: 232px;
+  max-width: 232px;
+  margin: 0;
+}
+.card-case-list .card-case-fig img {
+  display: block;
+  width: 232px;
+  height: 174px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: #f6f2e9;
+}
+.card-case-list .card-case-fig figcaption {
+  width: 232px;
+  margin: 5px 0 0;
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+/* 案例卡独占整行 → 案例列表呈单列横向列表（单文件版用 .grid 多列，故需强制） */
+.grid > .card-case-list { grid-column: 1 / -1; }
+.is-cases { gap: 16px; }
+
+@media (max-width: 900px) {
+  .card-case-list { gap: 14px; padding: 18px; }
+  .card-case-list .card-case-fig { flex: 0 0 200px; width: 200px; max-width: 200px; }
+  .card-case-list .card-case-fig img { width: 200px; height: 150px; }
+  .card-case-list .card-case-fig figcaption { width: 200px; }
+}
+@media (max-width: 640px) {
+  .card-case-list { gap: 12px; padding: 16px; }
+  .card-case-list .cc-title { font-size: 16.5px; }
+  .card-case-list .card-case-main .summary { font-size: 13px; line-height: 1.7; }
+  .card-case-list .card-case-fig { flex: 0 0 156px; width: 156px; max-width: 156px; }
+  .card-case-list .card-case-fig img { width: 156px; height: 117px; }
+  .card-case-list .card-case-fig figcaption { width: 156px; }
+}
+@media (max-width: 480px) {
+  .card-case-list { flex-direction: column; gap: 12px; padding: 14px; }
+  .card-case-list .cc-title { font-size: 16px; }
+  .card-case-list .cc-meta { font-size: 12px; gap: 6px; }
+  .card-case-list .card-case-fig { flex: 0 0 auto; width: 100%; max-width: 100%; }
+  .card-case-list .card-case-fig img { width: 100%; height: auto; aspect-ratio: 4 / 3; }
+  .card-case-list .card-case-fig figcaption { width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+}
+
+/* 案例卡补充：简介不参与拉伸 + 独立详情入口 */
+.card-case-list .card-case-main .summary { flex: 0 0 auto; }
+.card-case-list .cc-more { margin: 12px 0 0; }
+.card-case-list .cc-more a { color: var(--accent); font-size: 12.5px; text-decoration: none; }
+.card-case-list .cc-more a:hover { text-decoration: underline; }

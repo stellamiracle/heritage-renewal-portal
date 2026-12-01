@@ -89,13 +89,13 @@
     return '<p class="snippet"><span class="snippet-label">正文命中</span>'
       + (s0 > 0 ? '…' : '') + hl(frag, kw) + (s1 < body.length ? '…' : '') + '</p>';
   }
-  function caseFig(e, extraCls) {
+  function caseFig(e, extraCls, degrade) {
     if (!e || (e.type !== 'case' && e.type !== 'news') || !e.slug) return '';
     var ps = (e.photos || []).filter(function (p) { return p && p.src; });
       var lbl = e.type === 'news' ? '原文配图' : '现场照片';
     if (ps.length) {
       var p0 = ps[0];
-      var onerr = e.type === 'news' ? ' onerror="this.parentNode.remove()"' : '';
+      var onerr = (e.type === 'news' || degrade) ? ' onerror="this.parentNode.remove()"' : '';
       return '<figure class="card-fig card-fig-photo' + (extraCls ? ' ' + extraCls : '') + '"><img src="../' + String(p0.src).replace(/^\//, '') +
         '" alt="' + esc(e.title) + ' ' + lbl + '（来源发布方）" loading="lazy"' + onerr + '><figcaption>' + lbl + ' · 来源：' +
         esc(e.source_name || '原发布方') + '</figcaption></figure>';
@@ -125,6 +125,31 @@
       (chips ? '<p class="chips">' + chips + '</p>' : '') + bodySnippet(e, kw) + src + '</div>';
     return '<article class="card card-news' + (fig ? ' card-news-hasfig' : '') + '">' + body + fig + '</article>';
   }
+
+  /* 案例列表卡（资料检索 · 案例板块）：单列横向列表，左文字 / 右代表图 */
+  function caseListCard(e, kw) {
+    var label = TYPE_LABEL[e.type] || e.type;
+    var url = '../entry/' + (e.slug || e.id) + '.html';
+    var geo = e.region ? '<span class="cc-geo">' + hl(e.region, kw) + '</span>' : '';
+    var themes = (e.themes || []).slice(0, 3);
+    var cat = themes.length ? '<p class="cc-cat">分类：' + themes.map(function (t) { return hl(t, kw); }).join(' · ') + '</p>' : '';
+    var tags = (e.tags || []).slice(0, 4);
+    var chips = tags.length ? '<p class="chips">' + tags.map(function (t) { return '<span class="chip">' + hl(t, kw) + '</span>'; }).join('') + '</p>' : '';
+    var badge = (e.status && e.status !== label)
+      ? '<span class="badge ' + (STATUS_CLASS[e.status] || 'st-other') + '">' + esc(e.status) + '</span>'
+      : '';
+    var src = e.source_name ? '<p class="src">来源：' + esc(e.source_name) + '</p>' : '';
+    var fig = caseFig(e, 'card-case-fig', true);
+    var more = '<p class="cc-more"><a href="' + '../entry/' + (e.slug || e.id) + '.html' + '">查看详情 →</a></p>'
+    var main = '<div class="card-case-main">' +
+      '<h3 class="cc-title"><a href="' + url + '">' + hl(e.title, kw) + '</a></h3>' +
+      '<p class="cc-meta"><span class="tag tag-case">' + esc(label) + '</span>' + badge + geo +
+      (e.publish_date ? '<time>' + esc(e.publish_date) + '</time>' : '') + '</p>' +
+      cat +
+      '<p class="summary">' + hl(e.summary || '', kw) + '</p>' +
+      chips + src +more + '</div>';
+    return '<article class="card card-case-list">' + main + fig + '</article>';
+  }
   function card(e, kw, compact) {
     var label = TYPE_LABEL[e.type] || e.type;
     var url = '../entry/' + (e.slug || e.id) + '.html';
@@ -137,17 +162,9 @@
       : '';
     var src = e.source_name ? '<p class="src">来源：' + esc(e.source_name) + '</p>' : '';
     if (e.type === 'news') return newsCard(e, kw);
+
     if (compact && e.type === 'case') {
-      var region = e.region ? '<span class="cm-region">' + hl(e.region, kw) + '</span>' : '';
-      var kind = (e.themes || [])[0] ? '<span class="cm-kind">' + hl(e.themes[0], kw) + '</span>' : '';
-      var figC = caseFig(e) || '<div class="card-nofig">暂无现场照片</div>';
-      return '<article class="card card-case">' + figC +
-        '<div class="card-top"><span class="tag tag-' + esc(e.type) + '">' + esc(label) + '</span>' +
-        region + kind + '</div>' +
-        '<div class="cm-meta">' + badge + '<time>' + esc(e.publish_date || '') + '</time></div>' +
-        '<h3><a href="' + url + '">' + hl(e.title, kw) + '</a></h3>' +
-        '<p class="summary">' + hl(e.summary || '', kw) + '</p>' +
-        src + '</article>';
+      return caseListCard(e, kw);
     }
     return '<article class="card">' + caseFig(e) + '<div class="card-top"><span class="tag tag-' + esc(e.type) + '">' + esc(label) +
       '</span>' + badge + '<time>' + esc(e.publish_date || '') + '</time></div>' +

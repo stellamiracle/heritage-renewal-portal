@@ -132,9 +132,26 @@ function writablePhotos(data) {
     return true;
   });
 }
+/* 读取边界实体解码：部分入库文本已被 HTML 转义（如 &apos;），渲染前先解码，
+   渲染层再统一转义，避免页面出现字面量 "&apos;"。仅作用于标题/摘要；正文仍走 Markdown 渲染，不受影响。 */
+const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: '\u00a0' };
+function decodeEntities(s) {
+  if (typeof s !== 'string' || s.indexOf('&') === -1) return s;
+  return s.replace(/&(#x[0-9a-fA-F]+|#[0-9]+|[a-zA-Z][a-zA-Z0-9]*);/g, function (m, ent) {
+    if (ent.charAt(0) === '#') {
+      const hex = (ent.charAt(1) === 'x' || ent.charAt(1) === 'X');
+      const code = hex ? parseInt(ent.slice(2), 16) : parseInt(ent.slice(1), 10);
+      if (!isFinite(code) || code < 0 || code > 0x10FFFF) return m;
+      try { return String.fromCodePoint(code); } catch (e) { return m; }
+    }
+    const key = ent.toLowerCase();
+    return Object.prototype.hasOwnProperty.call(ENTITIES, key) ? ENTITIES[key] : m;
+  });
+}
+
 function rowToEntry(r) {
   if (!r) return null;
-  return {
+  const e = {
     ...r,
     themes: pj(r.themes),
     tags: pj(r.tags),
@@ -143,6 +160,9 @@ function rowToEntry(r) {
     featured: !!r.featured,
     type_label: TYPE_LABEL[r.type] || r.type,
   };
+  if (typeof e.title === 'string') e.title = decodeEntities(e.title);
+  if (typeof e.summary === 'string') e.summary = decodeEntities(e.summary);
+  return e;
 }
 
 function getEntry(idOrSlug) {
