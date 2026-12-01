@@ -924,12 +924,16 @@ body.is-case main.wrap { max-width: 1440px; }
   align-items: flex-start;
   gap: 20px;
 }
+/* 有图新闻：图片列整体下移 28px，使图片顶部与标题第一行大致对齐。
+   transform 为纯视觉偏移、不参与布局：卡片高度、文字位置、卡片间距、图片尺寸与左边缘均不变；
+   图片与其下方来源说明作为同一列一起下移；无图新闻不含 .card-news-fig，不受影响。 */
 .card-news-hasfig .card-news-fig {
   flex: 0 0 30%;
   width: 30%;
   min-width: 190px;
   max-width: 240px;
   margin: 0;
+  transform: translateY(28px);
 }
 .card-news-hasfig .card-news-fig img {
   display: block;
