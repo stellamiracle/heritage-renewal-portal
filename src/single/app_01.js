@@ -1,21 +1,45 @@
-  function figHtml(e) {
+  function figHtml(e, extraCls) {
     if (!e || (e.type !== 'case' && e.type !== 'news')) return '';
     var ps = (e.photos || []).filter(function (p) { return p && p.src; });
     if (ps.length) {
       var p0 = ps[0];
       var lbl = e.type === 'news' ? '原文配图' : '现场照片';
-      return '@LT@figure class=@Q@card-fig card-fig-photo@Q@@GT@@LT@img src=@Q@' + p0.src +
-        '@Q@ alt=@Q@' + E(e.title) + ' ' + lbl + '（来源发布方）@Q@ loading=@Q@lazy@Q@@GT@' +
+      var onerr = e.type === 'news' ? ' onerror=@Q@this.parentNode.remove()@Q@' : '';
+      return '@LT@figure class=@Q@card-fig card-fig-photo' + (extraCls ? ' ' + extraCls : '') + '@Q@@GT@@LT@img src=@Q@' + p0.src +
+        '@Q@ alt=@Q@' + E(e.title) + ' ' + lbl + '（来源发布方）@Q@ loading=@Q@lazy@Q@' + onerr + '@GT@' +
         '@LT@figcaption@GT@' + lbl + ' · 来源：' + E(e.source_name || '原发布方') +
         '@LT@/figcaption@GT@@LT@/figure@GT@';
     }
     return '';
   }
-  function cardHtml(e, compact) {
+  /* 动态（news）卡片：左文右图；无图不输出图片元素/容器/占位图，文字占满整卡 */
+  function newsCardHtml(e) {
+    var label = e.type_label || typeLabel(e.type);
+    var chips = (e.themes || []).slice(0, 3).map(function (t) {
+      return '@LT@span class=@Q@chip@Q@@GT@' + E(t) + '@LT@/span@GT@';
+    }).join('');
+    var stc = { '现行有效': 'st-valid', '失效': 'st-void', '已废止': 'st-void', '已失效': 'st-void', '废止': 'st-void', '实施中': 'st-running', '动态': 'st-dyn', '实践报道': 'st-report', '入选典型案例': 'st-case' };
+    var st = (e.status && e.status !== label)
+      ? '@LT@span class=@Q@badge ' + (stc[e.status] || 'st-other') + '@Q@@GT@' + E(e.status) + '@LT@/span@GT@' : '';
+    var srcName = e.source_name || e.issuer || '';
+    var sr = srcName ? '@LT@p class=@Q@src@Q@@GT@来源：' + E(srcName) + '@LT@/p@GT@' : '';
+    var meta = [E(e.issuer || ''), E(e.doc_no || '')].filter(Boolean).join(' · ');
+    var fig = figHtml(e, 'card-news-fig');
+    var body = '@LT@div class=@Q@card-news-main@Q@@GT@' +
+      '@LT@div class=@Q@card-top@Q@@GT@@LT@span class=@Q@tag tag-news@Q@@GT@' + E(label) + '@LT@/span@GT@' +
+      st + (e.publish_date ? '@LT@time@GT@' + E(e.publish_date) + '@LT@/time@GT@' : '') + '@LT@/div@GT@' +
+      '@LT@h3@GT@@LT@a href=@Q@' + href('/entry/' + e.slug) + '@Q@@GT@' + E(e.title) + '@LT@/a@GT@@LT@/h3@GT@' +
+      (meta ? '@LT@p class=@Q@meta@Q@@GT@' + meta + '@LT@/p@GT@' : '') +
+      '@LT@p class=@Q@summary@Q@@GT@' + E(e.summary || '') + '@LT@/p@GT@' +
+      (chips ? '@LT@p class=@Q@chips@Q@@GT@' + chips + '@LT@/p@GT@' : '') + sr + '@LT@/div@GT@';
+    return '@LT@article class=@Q@card card-news' + (fig ? ' card-news-hasfig' : '') + '@Q@@GT@' + body + fig + '@LT@/article@GT@';
+  }
+  function cardHtml(e, compact, inList) {
     var meta = [E(e.issuer || ''), E(e.doc_no || '')].filter(Boolean).join(' · ');
     var theme = (e.themes || []).slice(0, 3).map(function (t) {
       return '@LT@span class=@Q@chip@Q@@GT@' + E(t) + '@LT@/span@GT@';
     }).join('');
+    if (e.type === 'news' && inList) return newsCardHtml(e);
     if (compact && e.type === 'case') {
       var region = e.region ? '@LT@span class=@Q@cm-region@Q@@GT@' + E(e.region) + '@LT@/span@GT@' : '';
       var kind = (e.themes || [])[0] ? '@LT@span class=@Q@cm-kind@Q@@GT@' + E(e.themes[0]) + '@LT@/span@GT@' : '';

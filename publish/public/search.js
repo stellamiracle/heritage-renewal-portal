@@ -89,17 +89,41 @@
     return '<p class="snippet"><span class="snippet-label">正文命中</span>'
       + (s0 > 0 ? '…' : '') + hl(frag, kw) + (s1 < body.length ? '…' : '') + '</p>';
   }
-  function caseFig(e) {
+  function caseFig(e, extraCls) {
     if (!e || (e.type !== 'case' && e.type !== 'news') || !e.slug) return '';
     var ps = (e.photos || []).filter(function (p) { return p && p.src; });
       var lbl = e.type === 'news' ? '原文配图' : '现场照片';
     if (ps.length) {
       var p0 = ps[0];
-      return '<figure class="card-fig card-fig-photo"><img src="../' + String(p0.src).replace(/^\//, '') +
-        '" alt="' + esc(e.title) + ' ' + lbl + '（来源发布方）" loading="lazy"><figcaption>' + lbl + ' · 来源：' +
+      var onerr = e.type === 'news' ? ' onerror="this.parentNode.remove()"' : '';
+      return '<figure class="card-fig card-fig-photo' + (extraCls ? ' ' + extraCls : '') + '"><img src="../' + String(p0.src).replace(/^\//, '') +
+        '" alt="' + esc(e.title) + ' ' + lbl + '（来源发布方）" loading="lazy"' + onerr + '><figcaption>' + lbl + ' · 来源：' +
         esc(e.source_name || '原发布方') + '</figcaption></figure>';
     }
     return '';
+  }
+  /* 动态（news）卡片：左文右图；无图不输出图片元素/容器/占位图，文字占满整卡 */
+  function newsCard(e, kw) {
+    var label = TYPE_LABEL[e.type] || e.type;
+    var url = '../entry/' + (e.slug || e.id) + '.html';
+    var chips = (e.themes || []).slice(0, 3).map(function (t) {
+      return '<span class="chip">' + hl(t, kw) + '</span>';
+    }).join('');
+    var badge = (e.status && e.status !== label)
+      ? '<span class="badge ' + (STATUS_CLASS[e.status] || 'st-other') + '">' + esc(e.status) + '</span>'
+      : '';
+    var srcName = e.source_name || e.issuer || '';
+    var src = srcName ? '<p class="src">来源：' + esc(srcName) + '</p>' : '';
+    var meta = (e.issuer || '') + (e.doc_no ? ' · ' + e.doc_no : '');
+    var fig = caseFig(e, 'card-news-fig');
+    var body = '<div class="card-news-main">' +
+      '<div class="card-top"><span class="tag tag-news">' + esc(label) + '</span>' + badge +
+      '<time>' + esc(e.publish_date || '') + '</time></div>' +
+      '<h3><a href="' + url + '">' + hl(e.title, kw) + '</a></h3>' +
+      (meta ? '<p class="meta">' + hl(meta, kw) + '</p>' : '') +
+      '<p class="summary">' + hl(e.summary || '', kw) + '</p>' +
+      (chips ? '<p class="chips">' + chips + '</p>' : '') + bodySnippet(e, kw) + src + '</div>';
+    return '<article class="card card-news' + (fig ? ' card-news-hasfig' : '') + '">' + body + fig + '</article>';
   }
   function card(e, kw, compact) {
     var label = TYPE_LABEL[e.type] || e.type;
@@ -112,6 +136,7 @@
       ? '<span class="badge ' + (STATUS_CLASS[e.status] || 'st-other') + '">' + esc(e.status) + '</span>'
       : '';
     var src = e.source_name ? '<p class="src">来源：' + esc(e.source_name) + '</p>' : '';
+    if (e.type === 'news') return newsCard(e, kw);
     if (compact && e.type === 'case') {
       var region = e.region ? '<span class="cm-region">' + hl(e.region, kw) + '</span>' : '';
       var kind = (e.themes || [])[0] ? '<span class="cm-kind">' + hl(e.themes[0], kw) + '</span>' : '';

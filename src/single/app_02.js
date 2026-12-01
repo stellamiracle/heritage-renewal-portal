@@ -12,7 +12,7 @@
       if (compact) document.body.classList.add('is-case');
       else document.body.classList.remove('is-case');
     }
-    var cards = slice.map(function (x) { return cardHtml(x, compact); }).join('');
+    var cards = slice.map(function (x) { return cardHtml(x, compact, true); }).join('');
     var tabs = TYPES.map(function (t) {
       var nt = merge(q, { page: '' });
       if (q.type === t[0]) nt.type = '';

@@ -908,3 +908,62 @@ body.is-case main.wrap { max-width: 1440px; }
   .is-cases .card-case .card-nofig { height: auto; aspect-ratio: 5 / 3; margin: 0 0 4px; }
 }
 
+/* ---------- 资料检索：动态（news）卡片 · 左文右图（2026-11-30） ---------- */
+/* 有图新闻：左侧约 70% 文字（分类标签/发布时间/标题/摘要/来源），右侧 4:3 封面图 180×135（object-fit:cover，不拉伸）
+   无图新闻：完全不输出图片元素/图片容器/占位图，文字区占满卡片宽度
+   作用域限定 .card-news* 专属类，法规/政策/案例/活动卡片不受影响 */
+.card-news .card-news-main {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.card-news .card-news-main .summary { flex: 0 0 auto; }
+.card-news-hasfig {
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 20px;
+}
+.card-news-hasfig .card-news-fig {
+  flex: 0 0 30%;
+  width: 30%;
+  min-width: 190px;
+  max-width: 240px;
+  margin: 0;
+}
+.card-news-hasfig .card-news-fig img {
+  display: block;
+  width: 180px;
+  height: 135px;
+  margin-left: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: #f6f2e9;
+}
+.card-news-hasfig .card-news-fig figcaption {
+  width: 180px;
+  margin: 5px 0 0 auto;
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+/* 网格内（首页 / 单文件多列）新闻卡片独占整行，保证横向 70/30 有足够可用宽度 */
+.grid > .card-news { grid-column: 1 / -1; }
+@media (max-width: 900px) {
+  .card-news-hasfig { gap: 16px; }
+  .card-news-hasfig .card-news-fig { flex: 0 0 190px; width: 190px; min-width: 0; max-width: 190px; }
+}
+@media (max-width: 640px) {
+  .card-news-hasfig { gap: 14px; }
+  .card-news-hasfig .card-news-fig { flex: 0 0 150px; width: 150px; min-width: 0; max-width: 150px; }
+  .card-news-hasfig .card-news-fig img { width: 140px; height: 105px; }
+  .card-news-hasfig .card-news-fig figcaption { width: 140px; }
+}
+@media (max-width: 480px) {
+  .card-news-hasfig { gap: 10px; }
+  .card-news-hasfig .card-news-fig { flex: 0 0 120px; width: 120px; min-width: 0; max-width: 120px; }
+  .card-news-hasfig .card-news-fig img { width: 112px; height: 84px; }
+  .card-news-hasfig .card-news-fig figcaption { width: 112px; }
+}

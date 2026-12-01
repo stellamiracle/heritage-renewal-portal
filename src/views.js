@@ -82,7 +82,7 @@ function statusBadge(s) {
   return '<span class="badge ' + (map[s] || 'st-other') + '">' + E(s) + '</span>';
 }
 
-function caseFigure(e, mode) {
+function caseFigure(e, mode, extraCls) {
   if (!e || (e.type !== 'case' && e.type !== 'news') || !e.slug) return '';
   const photos = (Array.isArray(e.photos) ? e.photos : []).filter(function (p) { return p && p.src; });
   const isNews = e.type === 'news';
@@ -91,8 +91,10 @@ function caseFigure(e, mode) {
   if (mode === 'card') {
     if (photos.length) {
       const p0 = photos[0];
-      return '<figure class="card-fig card-fig-photo"><img src="' + E(p0.src) + '" alt="' + E(e.title) +
-        ' ' + figLabel + '（来源发布方）" loading="lazy"><figcaption>' + figLabel + ' · 来源：' +
+      /* 动态卡片：图片加载失败时移除整个图片区，退化为无图排版（不出现破图/空框/占位图） */
+      const onerr = isNews ? ' onerror="this.parentNode.remove()"' : '';
+      return '<figure class="card-fig card-fig-photo' + (extraCls ? ' ' + extraCls : '') + '"><img src="' + E(p0.src) + '" alt="' + E(e.title) +
+        ' ' + figLabel + '（来源发布方）" loading="lazy"' + onerr + '><figcaption>' + figLabel + ' · 来源：' +
         E(e.source_name || '原发布方') + '</figcaption></figure>';
     }
   }
@@ -112,11 +114,38 @@ function caseFigure(e, mode) {
   return mode === 'card' ? '' : photoSec;
 }
 
-function card(e, compact) {
+/* 动态（news）卡片：左文右图。
+   有图：左侧约 70% 文字（分类标签/发布时间/标题/摘要/来源），右侧 4:3 封面图 180×135（object-fit:cover，不变形）。
+   无图：图片字段为空/缺失/null/加载失败时，均不输出图片元素、图片容器或占位图，文字区占满整卡。 */
+function newsCard(e, fig, theme) {
+  const label = e.type_label || '动态';
+  const badge = (e.status && e.status !== label) ? statusBadge(e.status) : '';
+  const srcName = e.source_name || e.issuer || '';
+  const src = srcName ? '<p class="src">来源：' + E(srcName) + '</p>' : '';
+  const meta = [E(e.issuer || ''), e.doc_no ? E(e.doc_no) : ''].filter(Boolean).join(' · ');
+  const body = [
+    '<div class="card-news-main">',
+    '<div class="card-top"><span class="tag tag-news">' + E(label) + '</span>',
+    badge,
+    (e.publish_date ? '<time>' + E(e.publish_date) + '</time>' : ''), '</div>',
+    '<h3><a href="/entry/' + E(e.slug) + '">' + E(e.title) + '</a></h3>',
+    (meta ? '<p class="meta">' + meta + '</p>' : ''),
+    '<p class="summary">' + E(e.summary || '') + '</p>',
+    (theme ? '<p class="chips">' + theme + '</p>' : ''),
+    src,
+    '</div>',
+  ].join('');
+  if (!fig) return '<article class="card card-news">' + body + '</article>';
+  return '<article class="card card-news card-news-hasfig">' + body + fig + '</article>';
+}
+
+function card(e, compact, inList) {
   const meta = [E(e.issuer || ''), e.doc_no ? E(e.doc_no) : ''].filter(Boolean).join(' · ');
   const theme = (e.themes || []).slice(0, 3).map(function (t) { return '<span class="chip">' + E(t) + '</span>'; }).join('');
   const src = e.source_name ? '<p class="src">来源：' + E(e.source_name) + '</p>' : '';
-  const fig = caseFigure(e, 'card');
+  const isNewsList = (e.type === 'news' && !!inList);
+  const fig = caseFigure(e, 'card', isNewsList ? 'card-news-fig' : '');
+  if (isNewsList) return newsCard(e, fig, theme);
   if (compact && e.type === 'case') {
     const region = e.region ? '<span class="cm-region">' + E(e.region) + '</span>' : '';
     const kind = (e.themes || [])[0] ? '<span class="cm-kind">' + E(e.themes[0]) + '</span>' : '';
@@ -342,7 +371,7 @@ function browsePage(d) {
   '</form>',
   ].join(NL);
   const isCase = q.type === 'case';
-  const list = (d.entries || []).map(function (x) { return card(x, isCase); }).join('');
+  const list = (d.entries || []).map(function (x) { return card(x, isCase, true); }).join('');
   const tc = d.themeCounts || {};
   const topThemes = Object.keys(tc).sort(function (a, b) { return tc[b] - tc[a]; }).slice(0, 18);
   const themeCloud = topThemes.map(function (t) {

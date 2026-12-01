@@ -914,6 +914,65 @@ body.is-case main.wrap { max-width: 1440px; }
   .is-cases .card-case .card-nofig { height: auto; aspect-ratio: 5 / 3; margin: 0 0 4px; }
 }
 
+/* ---------- 资料检索：动态（news）卡片 · 左文右图（2026-11-30） ---------- */
+/* 有图新闻：左侧约 70% 文字（分类标签/发布时间/标题/摘要/来源），右侧 4:3 封面图 180×135（object-fit:cover，不拉伸）
+   无图新闻：完全不输出图片元素/图片容器/占位图，文字区占满卡片宽度
+   作用域限定 .card-news* 专属类，法规/政策/案例/活动卡片不受影响 */
+.card-news .card-news-main {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.card-news .card-news-main .summary { flex: 0 0 auto; }
+.card-news-hasfig {
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 20px;
+}
+.card-news-hasfig .card-news-fig {
+  flex: 0 0 30%;
+  width: 30%;
+  min-width: 190px;
+  max-width: 240px;
+  margin: 0;
+}
+.card-news-hasfig .card-news-fig img {
+  display: block;
+  width: 180px;
+  height: 135px;
+  margin-left: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: #f6f2e9;
+}
+.card-news-hasfig .card-news-fig figcaption {
+  width: 180px;
+  margin: 5px 0 0 auto;
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+/* 网格内（首页 / 单文件多列）新闻卡片独占整行，保证横向 70/30 有足够可用宽度 */
+.grid > .card-news { grid-column: 1 / -1; }
+@media (max-width: 900px) {
+  .card-news-hasfig { gap: 16px; }
+  .card-news-hasfig .card-news-fig { flex: 0 0 190px; width: 190px; min-width: 0; max-width: 190px; }
+}
+@media (max-width: 640px) {
+  .card-news-hasfig { gap: 14px; }
+  .card-news-hasfig .card-news-fig { flex: 0 0 150px; width: 150px; min-width: 0; max-width: 150px; }
+  .card-news-hasfig .card-news-fig img { width: 140px; height: 105px; }
+  .card-news-hasfig .card-news-fig figcaption { width: 140px; }
+}
+@media (max-width: 480px) {
+  .card-news-hasfig { gap: 10px; }
+  .card-news-hasfig .card-news-fig { flex: 0 0 120px; width: 120px; min-width: 0; max-width: 120px; }
+  .card-news-hasfig .card-news-fig img { width: 112px; height: 84px; }
+  .card-news-hasfig .card-news-fig figcaption { width: 112px; }
+}
 </style>
 </head>
 <body>
@@ -1003,24 +1062,48 @@ body.is-case main.wrap { max-width: 1440px; }
       ' · 数据更新时间 ' + E(D.updated || '') + '</p>' +
       '</div></footer>';
   }
-  function figHtml(e) {
+  function figHtml(e, extraCls) {
     if (!e || (e.type !== 'case' && e.type !== 'news')) return '';
     var ps = (e.photos || []).filter(function (p) { return p && p.src; });
     if (ps.length) {
       var p0 = ps[0];
       var lbl = e.type === 'news' ? '原文配图' : '现场照片';
-      return '<figure class="card-fig card-fig-photo"><img src="' + p0.src +
-        '" alt="' + E(e.title) + ' ' + lbl + '（来源发布方）" loading="lazy">' +
+      var onerr = e.type === 'news' ? ' onerror="this.parentNode.remove()"' : '';
+      return '<figure class="card-fig card-fig-photo' + (extraCls ? ' ' + extraCls : '') + '"><img src="' + p0.src +
+        '" alt="' + E(e.title) + ' ' + lbl + '（来源发布方）" loading="lazy"' + onerr + '>' +
         '<figcaption>' + lbl + ' · 来源：' + E(e.source_name || '原发布方') +
         '</figcaption></figure>';
     }
     return '';
   }
-  function cardHtml(e, compact) {
+  /* 动态（news）卡片：左文右图；无图不输出图片元素/容器/占位图，文字占满整卡 */
+  function newsCardHtml(e) {
+    var label = e.type_label || typeLabel(e.type);
+    var chips = (e.themes || []).slice(0, 3).map(function (t) {
+      return '<span class="chip">' + E(t) + '</span>';
+    }).join('');
+    var stc = { '现行有效': 'st-valid', '失效': 'st-void', '已废止': 'st-void', '已失效': 'st-void', '废止': 'st-void', '实施中': 'st-running', '动态': 'st-dyn', '实践报道': 'st-report', '入选典型案例': 'st-case' };
+    var st = (e.status && e.status !== label)
+      ? '<span class="badge ' + (stc[e.status] || 'st-other') + '">' + E(e.status) + '</span>' : '';
+    var srcName = e.source_name || e.issuer || '';
+    var sr = srcName ? '<p class="src">来源：' + E(srcName) + '</p>' : '';
+    var meta = [E(e.issuer || ''), E(e.doc_no || '')].filter(Boolean).join(' · ');
+    var fig = figHtml(e, 'card-news-fig');
+    var body = '<div class="card-news-main">' +
+      '<div class="card-top"><span class="tag tag-news">' + E(label) + '</span>' +
+      st + (e.publish_date ? '<time>' + E(e.publish_date) + '</time>' : '') + '</div>' +
+      '<h3><a href="' + href('/entry/' + e.slug) + '">' + E(e.title) + '</a></h3>' +
+      (meta ? '<p class="meta">' + meta + '</p>' : '') +
+      '<p class="summary">' + E(e.summary || '') + '</p>' +
+      (chips ? '<p class="chips">' + chips + '</p>' : '') + sr + '</div>';
+    return '<article class="card card-news' + (fig ? ' card-news-hasfig' : '') + '">' + body + fig + '</article>';
+  }
+  function cardHtml(e, compact, inList) {
     var meta = [E(e.issuer || ''), E(e.doc_no || '')].filter(Boolean).join(' · ');
     var theme = (e.themes || []).slice(0, 3).map(function (t) {
       return '<span class="chip">' + E(t) + '</span>';
     }).join('');
+    if (e.type === 'news' && inList) return newsCardHtml(e);
     if (compact && e.type === 'case') {
       var region = e.region ? '<span class="cm-region">' + E(e.region) + '</span>' : '';
       var kind = (e.themes || [])[0] ? '<span class="cm-kind">' + E(e.themes[0]) + '</span>' : '';
@@ -1177,7 +1260,7 @@ body.is-case main.wrap { max-width: 1440px; }
       if (compact) document.body.classList.add('is-case');
       else document.body.classList.remove('is-case');
     }
-    var cards = slice.map(function (x) { return cardHtml(x, compact); }).join('');
+    var cards = slice.map(function (x) { return cardHtml(x, compact, true); }).join('');
     var tabs = TYPES.map(function (t) {
       var nt = merge(q, { page: '' });
       if (q.type === t[0]) nt.type = '';
