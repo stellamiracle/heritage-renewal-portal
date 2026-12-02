@@ -180,6 +180,23 @@ const EVENTS = [
   evidence: 'CONCRETO Academy Final Event. Join us on December 4th in Brussels for the CONCRETO Academy Final Event! As we bring three years of collaboration, learning, and knowledge exchange to a close, we invite you to celebrate the achievements of the CONCRETO project and look ahead to the future of concrete heritage conservation.',
   source_name: 'CONCRETO Academy 官方页面',
   source_url: 'https://concreto-academy.org/concreto-academy-final-event/'
+},
+{
+  slug: 'ev-whc44-fuzhou-20210717',
+  name: '第44届世界遗产大会“城市历史景观保护与可持续发展”边会',
+  name_en: '44th World Heritage Convention Side Event on Urban Historical Landscape Protection and Sustainable Development',
+  type: '学术研讨会',
+  topics: ['文化遗产', '历史文化保护', '世界遗产', '城市更新'],
+  format: '线下会议',
+  start_date: '2021-07-17', end_date: '2021-07-17',
+  country: '中国', city: '福州', region: '中国', venue: '福州海峡文化会展中心',
+  organizer: '国家文物局、北京市人民政府',
+  co_organizer: '',
+  series: '第44届世界遗产大会',
+  summary: '2021年7月17日下午，由国家文物局和北京市人民政府共同主办的第44届世界遗产大会“城市历史景观保护与可持续发展”边会在福州海峡文化会展中心举办。边会恰逢联合国教科文组织《关于历史城市景观的建议书》发布十周年，邀请十余位国际专家分享京都、罗马、巴西利亚等历史城市遗产保护案例，并探讨城市历史景观保护的有效途径与世界遗产框架下的保护管理实践。北京市副市长杨斌出席并致辞，会议展示了北京历史文化名城保护成果，助推北京中轴线申遗。',
+  evidence: '7月17日下午，由国家文物局和北京市人民政府共同主办的第44届世界遗产大会“城市历史景观保护与可持续发展”边会在福州海峡文化会展中心举办。国内外知名文化遗产保护专家围绕“历史文化景观保护与可持续发展”这一主题在线上进行探讨。',
+  source_name: '北京市人民政府外事办公室',
+  source_url: 'https://wb.beijing.gov.cn/home/dwhz/dbjw/202107/t20210719_2439523.html'
 }
 ];
 

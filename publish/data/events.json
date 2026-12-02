@@ -1,7 +1,42 @@
 {
-  "generated_at": "2026-12-01T10:29:44.844Z",
-  "count": 20,
+  "generated_at": "2026-12-02T05:17:23.272Z",
+  "count": 21,
   "events": [
+    {
+      "id": 21,
+      "slug": "ev-whc44-fuzhou-20210717",
+      "name": "第44届世界遗产大会“城市历史景观保护与可持续发展”边会",
+      "name_en": "44th World Heritage Convention Side Event on Urban Historical Landscape Protection and Sustainable Development",
+      "type": "学术研讨会",
+      "topics": [
+        "文化遗产",
+        "历史文化保护",
+        "世界遗产",
+        "城市更新"
+      ],
+      "format": "线下会议",
+      "status": "已结束",
+      "start_date": "2021-07-17",
+      "end_date": "2021-07-17",
+      "deadline": "",
+      "country": "中国",
+      "city": "福州",
+      "region": "中国",
+      "venue": "福州海峡文化会展中心",
+      "organizer": "国家文物局、北京市人民政府",
+      "co_organizer": "",
+      "audience": "",
+      "fee": "",
+      "series": "第44届世界遗产大会",
+      "summary": "2021年7月17日下午，由国家文物局和北京市人民政府共同主办的第44届世界遗产大会“城市历史景观保护与可持续发展”边会在福州海峡文化会展中心举办。边会恰逢联合国教科文组织《关于历史城市景观的建议书》发布十周年，邀请十余位国际专家分享京都、罗马、巴西利亚等历史城市遗产保护案例，并探讨城市历史景观保护的有效途径与世界遗产框架下的保护管理实践。北京市副市长杨斌出席并致辞，会议展示了北京历史文化名城保护成果，助推北京中轴线申遗。",
+      "evidence": "7月17日下午，由国家文物局和北京市人民政府共同主办的第44届世界遗产大会“城市历史景观保护与可持续发展”边会在福州海峡文化会展中心举办。国内外知名文化遗产保护专家围绕“历史文化景观保护与可持续发展”这一主题在线上进行探讨。",
+      "source_name": "北京市人民政府外事办公室",
+      "source_url": "https://wb.beijing.gov.cn/home/dwhz/dbjw/202107/t20210719_2439523.html",
+      "registration_url": "https://wb.beijing.gov.cn/home/dwhz/dbjw/202107/t20210719_2439523.html",
+      "visibility": "public",
+      "created_at": "2026-12-02T03:44:42.649Z",
+      "updated_at": "2026-12-02T03:44:42.649Z"
+    },
     {
       "id": 11,
       "slug": "ev-tv189-20250625-longmen",
@@ -135,7 +170,7 @@
       "registration_url": "http://www.icomoschina.org.cn/content/details57_23224.html",
       "visibility": "public",
       "created_at": "2026-11-23T06:56:48.383Z",
-      "updated_at": "2026-11-23T06:56:48.383Z"
+      "updated_at": "2026-12-02T03:44:42.590Z"
     },
     {
       "id": 14,
@@ -337,7 +372,7 @@
       "registration_url": "https://www.planning.org.cn/solicity/view?id=2795",
       "visibility": "public",
       "created_at": "2026-11-23T06:56:48.320Z",
-      "updated_at": "2026-11-23T06:56:48.320Z"
+      "updated_at": "2026-12-02T03:44:42.556Z"
     },
     {
       "id": 8,
@@ -372,7 +407,7 @@
       "registration_url": "https://www.planning.org.cn/solicity/view?id=2812",
       "visibility": "public",
       "created_at": "2026-11-23T06:56:48.361Z",
-      "updated_at": "2026-11-23T06:56:48.361Z"
+      "updated_at": "2026-12-02T03:44:42.573Z"
     },
     {
       "id": 19,
@@ -474,7 +509,7 @@
       "registration_url": "http://www.ncha.gov.cn/art/2026/11/19/art_723_205857.html",
       "visibility": "public",
       "created_at": "2026-11-23T06:56:48.224Z",
-      "updated_at": "2026-11-23T06:56:48.224Z"
+      "updated_at": "2026-12-02T03:44:42.516Z"
     },
     {
       "id": 6,
@@ -508,7 +543,7 @@
       "registration_url": "https://www.gov.mo/zh-hant/news/1283524/",
       "visibility": "public",
       "created_at": "2026-11-23T06:56:48.274Z",
-      "updated_at": "2026-11-23T06:56:48.274Z"
+      "updated_at": "2026-12-02T03:44:42.539Z"
     },
     {
       "id": 10,
@@ -542,7 +577,7 @@
       "registration_url": "https://concreto-academy.org/concreto-academy-final-event/",
       "visibility": "public",
       "created_at": "2026-11-23T06:56:48.403Z",
-      "updated_at": "2026-11-23T06:56:48.403Z"
+      "updated_at": "2026-12-02T03:44:42.620Z"
     },
     {
       "id": 2,
@@ -575,7 +610,7 @@
       "registration_url": "https://www.europanostra.org/events/70th-anniversary-of-the-treaties-of-rome-from-17-to-21-march-2027/",
       "visibility": "public",
       "created_at": "2026-11-23T06:56:48.157Z",
-      "updated_at": "2026-11-23T06:56:48.157Z"
+      "updated_at": "2026-12-02T03:44:42.422Z"
     },
     {
       "id": 4,
@@ -609,7 +644,7 @@
       "registration_url": "https://ticcih.org/medellin2027/",
       "visibility": "public",
       "created_at": "2026-11-23T06:56:48.203Z",
-      "updated_at": "2026-11-23T06:56:48.203Z"
+      "updated_at": "2026-12-02T03:44:42.480Z"
     },
     {
       "id": 3,
@@ -643,7 +678,7 @@
       "registration_url": "https://www.icomos.org/event/terra-congress-2027/",
       "visibility": "public",
       "created_at": "2026-11-23T06:56:48.174Z",
-      "updated_at": "2026-11-23T06:56:48.174Z"
+      "updated_at": "2026-12-02T03:44:42.457Z"
     },
     {
       "id": 1,
@@ -677,7 +712,7 @@
       "registration_url": "https://www.europanostra.org/events/european-cultural-heritage-summit-2027/",
       "visibility": "public",
       "created_at": "2026-11-23T06:56:48.120Z",
-      "updated_at": "2026-11-23T06:56:48.120Z"
+      "updated_at": "2026-12-02T03:44:42.304Z"
     }
   ]
 }
