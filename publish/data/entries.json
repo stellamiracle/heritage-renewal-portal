@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T05:17:23.828Z",
+  "generated_at": "2026-12-17T09:20:13.196Z",
   "count": 148,
   "entries": [
     {
@@ -27,7 +27,7 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:35:46.706Z",
-      "updated_at": "2026-11-18T07:35:46.706Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": null,
       "lon": null,
       "wh_id": null,
@@ -196,11 +196,116 @@
       "visibility": "public",
       "author": "工作区核验导入",
       "created_at": "2026-11-19T07:28:16.000Z",
-      "updated_at": "2026-11-19 07:28:51",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": null,
       "lon": null,
       "wh_id": null,
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/news-20261116-cefe783c/01.jpg",
+          "orig": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/KKncgiciaictqvypEJFT0YhVRjDweQPzBYPj6Mg8O0lccVxxhT7iaicUEm81qdFPPMQjnN0IbvTrmkJHcAhDKXKaLjjp8btmGorySrqoUcrfCichY/0?wx_fmt=jpeg",
+          "w": 1280,
+          "h": 544,
+          "kind": "og",
+          "bytes": 59073,
+          "sha256": "fe5a1513da3b2a71bdc89814a68cbdd4f8e1f0d23339540537d198d231d9030f",
+          "dhash": "0003171707030100",
+          "file_sha256": "0fcadd57725db2cf1507dbb27e14a3e9cc1dddc63b6aac39dcc407b08b08f513",
+          "captured_at": "2026-12-17T10:27:11"
+        },
+        {
+          "file": "02.jpg",
+          "src": "/public/photos/news-20261116-cefe783c/02.jpg",
+          "orig": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/KKncgiciaictqtUNEjKELZmc03pRGJJHoaKQknBiayDsV6U8I9icaFYYfUq8XX4z7hO9PwTDAaLZ7UmLNFLWqtnd0AdW6n4YbdAtKqibQn9sq7fYQ/640?wx_fmt=jpeg",
+          "w": 1080,
+          "h": 459,
+          "kind": "img",
+          "bytes": 73539,
+          "sha256": "01274fcccc59dbded1f3eb7c3494c372aa3b344d1b24da6bd77035b42e1bb80b",
+          "dhash": "8206424646060545",
+          "file_sha256": "340ac92ab4d0acad493d9e378da80cbc48c9c34ea7bf7f20022e93b8e63f6238",
+          "captured_at": "2026-12-17T10:27:11"
+        },
+        {
+          "file": "03.jpg",
+          "src": "/public/photos/news-20261116-cefe783c/03.jpg",
+          "orig": "https://mmbiz.qpic.cn/mmbiz_jpg/KKncgiciaictqsRhVMBzYpyibUaMDXUIlbiaDanibJS5Dya71EcHx8DU9CucNLorKXbazyeCGLMMPAt1L6NGOlREicIWyWuot6FRLn1J2XNKz8OxmE/640?wx_fmt=jpeg",
+          "w": 1080,
+          "h": 460,
+          "kind": "img",
+          "bytes": 109490,
+          "sha256": "fb67f9efe9b07f16ff7ce229b9f551329aa8639baa78ed66303e0df7c6954bb5",
+          "dhash": "60acc2caa6cac1cb",
+          "file_sha256": "1dee1497565809ce183e3f30ac294e8d84bf27112252aff9303e88d95a49482f",
+          "captured_at": "2026-12-17T10:27:11"
+        },
+        {
+          "file": "04.jpg",
+          "src": "/public/photos/news-20261116-cefe783c/04.jpg",
+          "orig": "https://mmbiz.qpic.cn/mmbiz_jpg/KKncgiciaictqtg831qQfu46hW1bia29xgQFaD8dhx4Dw5TH5HmzBE4zMEXNsEzpLFWOicHzjxhubc2kMy8Y1dZQbWzleBKecqhdGRS2uVyk43tU/640?wx_fmt=jpeg",
+          "w": 1080,
+          "h": 459,
+          "kind": "img",
+          "bytes": 41880,
+          "sha256": "f6f6d4e77c387e9daf51d608b723831f00d750acf1eb2ed75a12ef4b1e246e32",
+          "dhash": "0f0e626159490f2d",
+          "file_sha256": "c016f4d88859d02be4b7bf48c240c84c2be6dfc197710ebf3c8ede457db0a4db",
+          "captured_at": "2026-12-17T10:27:11"
+        },
+        {
+          "file": "05.jpg",
+          "src": "/public/photos/news-20261116-cefe783c/05.jpg",
+          "orig": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/Ly312h0vBwz0cIfzTdZ5M8UO9AoDF51oF8mrU59UtN8QdfXfvNwQWOGnicO3GWdxibggA3yeUSYYJeZ6gvCqX86w/640?wx_fmt=jpeg&from=appmsg",
+          "w": 1080,
+          "h": 1512,
+          "kind": "img",
+          "bytes": 178944,
+          "sha256": "94638c07b128727226bbbec83f9fcf3be7b179146edebd204578b03e6ec1e460",
+          "dhash": "5e865e367692f7c9",
+          "file_sha256": "2245baf7a5a03fc4f199bf8911717b510697cb697b401a52ab317bafa65df99f",
+          "captured_at": "2026-12-17T10:27:11"
+        },
+        {
+          "file": "06.jpg",
+          "src": "/public/photos/news-20261116-cefe783c/06.jpg",
+          "orig": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/Ly312h0vBwwZ0DtYLeRu6eQfsYX7A2pc5MNwXnNaY1dGGib3x3HmSbeiadQ7L1ibZ4UbMrXwJicNXWJibSv86YyouXg/640?wx_fmt=jpeg&from=appmsg",
+          "w": 1080,
+          "h": 554,
+          "kind": "img",
+          "bytes": 65632,
+          "sha256": "b8b7d66fb22d24b624e84461015ba5aa6e90cec91fd012ec6527e49276c56ebe",
+          "dhash": "01418dcbc9951514",
+          "file_sha256": "a526d3f9f5d43574e948c4fd193c7a93f1fe6e8dc76a85ae9c822ce39f657d9b",
+          "captured_at": "2026-12-17T10:27:11"
+        },
+        {
+          "file": "07.jpg",
+          "src": "/public/photos/news-20261116-cefe783c/07.jpg",
+          "orig": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/Ly312h0vBwzvL3OT6B9spVic9DTW55KyeKN04dpHQeL5rAnw66OJddxdWEZnYD3PtJMTwLia9zRfLRSicVRnWMJ0Q/640?wx_fmt=jpeg&from=appmsg",
+          "w": 1024,
+          "h": 515,
+          "kind": "img",
+          "bytes": 54092,
+          "sha256": "a1c12e63e5e9df074f1b6ec289bed0a06087007f5f51a1b226a64939670e4def",
+          "dhash": "90aaeae1ae83a3e2",
+          "file_sha256": "b7237a621b8b89a3c91d885e78f73eb6b487833daa6ad58aa779b4e214e00e7e",
+          "captured_at": "2026-12-17T10:27:11"
+        },
+        {
+          "file": "08.jpg",
+          "src": "/public/photos/news-20261116-cefe783c/08.jpg",
+          "orig": "https://mmbiz.qpic.cn/mmbiz_jpg/KKncgiciaictqunPHbDStmLEG5sU9XrGgbNseoOL2KDN1fr5cmBnwseVxooA7aOpeeSn7f7cq4GhDAdd9S3alNnzFCeZx9UPbnbPLr1BqX1HUE/640?wx_fmt=jpeg&from=appmsg",
+          "w": 1080,
+          "h": 1769,
+          "kind": "img",
+          "bytes": 304676,
+          "sha256": "416ea4b68b8bf7458fccc0c71101de70ff340a8f8b89f0d99ebb42188474456f",
+          "dhash": "1ad49864b8d4ec29",
+          "file_sha256": "6d00b69ee95cec7d08baaf00b584c4e283670958265cd0b8ed48ad47dfc940ad",
+          "captured_at": "2026-12-17T10:27:11"
+        }
+      ],
       "type_label": "动态"
     },
     {
@@ -235,7 +340,7 @@
       "visibility": "public",
       "author": "工作区核验导入",
       "created_at": "2026-11-19T07:28:16.000Z",
-      "updated_at": "2026-11-19 07:29:29",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": null,
       "lon": null,
       "wh_id": null,
@@ -408,11 +513,108 @@
       "visibility": "public",
       "author": "工作区核验导入",
       "created_at": "2026-11-19T07:28:16.000Z",
-      "updated_at": "2026-11-25T09:20:57.478Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": null,
       "lon": null,
       "wh_id": null,
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/news-20261102-f3bc24f3/01.jpg",
+          "orig": "https://mmbiz.qpic.cn/mmbiz_jpg/tlicFHEs0W9Wrgicee333aFFAvVakL45jichRaVARicAvn8R145RapGlmVOk8AsSMmd5zUm5aQgC6lsUCtbea9wpC855QQniaxS54XuKMBlXSfR4/0?wx_fmt=jpeg",
+          "w": 1123,
+          "h": 478,
+          "kind": "og",
+          "bytes": 48210,
+          "sha256": "8df3c981b0bcf349879f3da96a26d67f794af163efad6d022165cd60c63b63e6",
+          "dhash": "100f97050516101f",
+          "captured_at": "2026-12-03T11:24:38"
+        },
+        {
+          "file": "02.jpg",
+          "src": "/public/photos/news-20261102-f3bc24f3/02.jpg",
+          "orig": "https://mmbiz.qpic.cn/mmbiz_png/tlicFHEs0W9VdnSk6cY5GEyrKibD3icZibQgTKpwYianOQUStnxaYFaicdmacgibYegEricjTjNajlyxpicdm6Ptq0DygTSgyhnVFoiaBcr37DQQq0wpM/640?wx_fmt=png&from=appmsg",
+          "w": 1080,
+          "h": 596,
+          "kind": "img",
+          "bytes": 399274,
+          "sha256": "409e5cb9f18a2b3753eefcdd874035995e029ce4ab9b21b0dbdbdccd24b3eedd",
+          "dhash": "1100160515101e0f",
+          "captured_at": "2026-12-03T11:24:38"
+        },
+        {
+          "file": "03.jpg",
+          "src": "/public/photos/news-20261102-f3bc24f3/03.jpg",
+          "orig": "https://mmbiz.qpic.cn/mmbiz_png/tlicFHEs0W9V9beKjbAgE65cjbgDzANjzWL8BibI3GqEHZuMKphHR5xQPeGBq7CqNLLXqIYgpqF6TiclicdrvRA3KoRrnveF5rk2Z12xGtycyaU/640?wx_fmt=png&from=appmsg",
+          "w": 553,
+          "h": 241,
+          "kind": "img",
+          "bytes": 122392,
+          "sha256": "d528a80aad0bc51cb48607e91374049b7fd8d446e3834bb2d61912578f015e50",
+          "dhash": "3703297a7a692f03",
+          "captured_at": "2026-12-03T11:24:38"
+        },
+        {
+          "file": "04.jpg",
+          "src": "/public/photos/news-20261102-f3bc24f3/04.jpg",
+          "orig": "https://mmbiz.qpic.cn/sz_mmbiz_png/tlicFHEs0W9VrGodyBg2xDaKIuY1SwEW5vCLricPwuNE7II7FtRCIia1SZMAQMuWiaJRJvniaeicdouWAAZK0F0eibHiaibK55N6PCIYaq5tLUl7sQYU/640?wx_fmt=png&from=appmsg",
+          "w": 553,
+          "h": 319,
+          "kind": "img",
+          "bytes": 83976,
+          "sha256": "d8de2f0663becc153eced9d3d7b6b8bc1765667d91bffc079a2648aab9ea9380",
+          "dhash": "919a5818cc88881c",
+          "captured_at": "2026-12-03T11:24:38"
+        },
+        {
+          "file": "05.jpg",
+          "src": "/public/photos/news-20261102-f3bc24f3/05.jpg",
+          "orig": "https://mmbiz.qpic.cn/mmbiz_png/tlicFHEs0W9WPtGViciaoZic9AV6IiavWU5yXOxAKlA9DTH094SOygiaZIEtR1cbJkFicLRKS5oWpILVMYuibtuPoSsbx5jf93VHa048JRBWAib1O2HQ/640?wx_fmt=png&from=appmsg",
+          "w": 554,
+          "h": 301,
+          "kind": "img",
+          "bytes": 104925,
+          "sha256": "5242a5a40eb1b9acc16c8af9b08ac37b17a1fed8557ec5fe778b75f991418d3e",
+          "dhash": "8385c480b4a494a4",
+          "captured_at": "2026-12-03T11:24:38"
+        },
+        {
+          "file": "06.jpg",
+          "src": "/public/photos/news-20261102-f3bc24f3/06.jpg",
+          "orig": "https://mmbiz.qpic.cn/sz_mmbiz_png/tlicFHEs0W9Xc3pWxX4KSIzUP0tic9EvDHYl8YAhOcFlcWyQIVTNgicGvaLDDQnYOcom1miatMIytALYuWowqzw3hh9C7ZtAZlYDqR85gicGB29k/640?wx_fmt=png&from=appmsg",
+          "w": 554,
+          "h": 245,
+          "kind": "img",
+          "bytes": 86090,
+          "sha256": "5d775cb89883acfb697497347e7de5d1f4e87f72b5f45528b7fb3b57db4c7be3",
+          "dhash": "0183a6b2339d4b4b",
+          "captured_at": "2026-12-03T11:24:38"
+        },
+        {
+          "file": "07.jpg",
+          "src": "/public/photos/news-20261102-f3bc24f3/07.jpg",
+          "orig": "https://mmbiz.qpic.cn/sz_mmbiz_png/tlicFHEs0W9VdgOYRzNgA1pvTzycHhxIGqgK8EWBkPGLia3IWoPA0lbv8KQgMAQpw1p827XWpOEw9rxFv76AmuU8G7kxnWPiatrkLb6iae2ykmQ/640?wx_fmt=png&from=appmsg",
+          "w": 553,
+          "h": 263,
+          "kind": "img",
+          "bytes": 171701,
+          "sha256": "8f1aa73aee5dcf0367780b6a40da59647f98ecbe3eb43099b4bbf2bb4b5d05a7",
+          "dhash": "40606c6d4d6e6e69",
+          "captured_at": "2026-12-03T11:24:39"
+        },
+        {
+          "file": "08.jpg",
+          "src": "/public/photos/news-20261102-f3bc24f3/08.jpg",
+          "orig": "https://mmbiz.qpic.cn/sz_mmbiz_png/tlicFHEs0W9W7t74GGsBt82hFFajP5lLJjD3mcRSrl6rxXIPG4ngvBDEia0Sbeicg6zkPeh0zdKe5tPNyTib34qYtc8BrwL3585ImcUnbksJ9fU/640?wx_fmt=png&from=appmsg",
+          "w": 557,
+          "h": 266,
+          "kind": "img",
+          "bytes": 97648,
+          "sha256": "f6a0bb187489364b40acf0243df70aa4624666986de1ce3da5dd73895c18e87d",
+          "dhash": "0e4b2b8783c1d094",
+          "captured_at": "2026-12-03T11:24:39"
+        }
+      ],
       "type_label": "动态"
     },
     {
@@ -448,11 +650,72 @@
       "visibility": "public",
       "author": "工作区核验导入",
       "created_at": "2026-11-25T09:20:57.536Z",
-      "updated_at": "2026-11-25T09:20:57.536Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": null,
       "lon": null,
       "wh_id": "",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/news-20261029-6d7caf40/01.jpg",
+          "orig": "https://tyzb.tv189.com/media/storage/default/20240628/ef/1-20240628-ef3c65acc0864ef2ba027c4915a17e86/ef3c65acc0864ef2ba027c4915a17e86.png",
+          "w": 1500,
+          "h": 560,
+          "kind": "api:data.coverUrl",
+          "bytes": 1131076,
+          "sha256": "6161dbead30e1aeea96465b76996694230c8d5058b5a20c6a4540711017926bb",
+          "dhash": "131717d7f3173753",
+          "captured_at": "2026-12-03T11:24:43"
+        },
+        {
+          "file": "02.jpg",
+          "src": "/public/photos/news-20261029-6d7caf40/02.jpg",
+          "orig": "https://tyzb.tv189.com/media/storage/default/20261021/8e/1-20261021-8edf40a5f0f94de9b1bcba9dcc071209/8edf40a5f0f94de9b1bcba9dcc071209.png",
+          "w": 960,
+          "h": 540,
+          "kind": "api:data.liveRoomDTOList[].converAddr",
+          "bytes": 483931,
+          "sha256": "07a5d964c42ac62a11843bf7b86379cccfa35e95f50028f385b9e54c0a192c91",
+          "dhash": "82aaf31313d7d9ab",
+          "captured_at": "2026-12-03T11:24:43"
+        },
+        {
+          "file": "03.jpg",
+          "src": "/public/photos/news-20261029-6d7caf40/03.jpg",
+          "orig": "https://tyzb.tv189.com/media/storage/default/20261021/37/1-20261021-378ee5c722894edda877a62cee0b3af3/378ee5c722894edda877a62cee0b3af3.png",
+          "w": 960,
+          "h": 540,
+          "kind": "api:data.liveRoomDTOList[].converAddr",
+          "bytes": 518421,
+          "sha256": "5bb5d3ac62209030680f082f5461bcddbd766bb2abb35cd26f762e0a2591f114",
+          "dhash": "2360f13396f7f3f2",
+          "captured_at": "2026-12-03T11:24:43"
+        },
+        {
+          "file": "04.jpg",
+          "src": "/public/photos/news-20261029-6d7caf40/04.jpg",
+          "orig": "https://tyzb.tv189.com/media/storage/default/20261023/2b/1-20261023-2b96ffff247046248b96bd607afc560a/2b96ffff247046248b96bd607afc560a.png",
+          "w": 692,
+          "h": 389,
+          "kind": "api:data.liveRoomDTOList[].converAddr",
+          "bytes": 264736,
+          "sha256": "bab2cb9bd9a67a6f16bef2c9a0d3822dbbecf1e8128143b8aa520aa6d40dbd07",
+          "dhash": "d0d0a12122a9a9d0",
+          "captured_at": "2026-12-03T11:24:44"
+        },
+        {
+          "file": "05.jpg",
+          "src": "/public/photos/news-20261029-6d7caf40/05.jpg",
+          "orig": "https://tyzb.tv189.com/media/storage/default/20261023/c6/1-20261023-c6af3945f41f448bb7fbfc1cab47f539/c6af3945f41f448bb7fbfc1cab47f539.png",
+          "w": 692,
+          "h": 389,
+          "kind": "api:data.liveRoomDTOList[].converAddr",
+          "bytes": 276066,
+          "sha256": "efa4b6e921d93c7f9f92c9560064d0f1c90435cdac9245adc6f501b3f1f89c28",
+          "dhash": "d4c4b13332f3f9d9",
+          "captured_at": "2026-12-03T11:24:44"
+        }
+      ],
       "type_label": "动态"
     },
     {
@@ -709,11 +972,25 @@
       "visibility": "public",
       "author": "工作区核验导入",
       "created_at": "2026-11-19T07:28:16.000Z",
-      "updated_at": "2026-11-19 07:28:51",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": null,
       "lon": null,
       "wh_id": null,
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/policy-20260920-b9ea2a2c/01.jpg",
+          "orig": "https://ghzrzyw.beijing.gov.cn/biaozhunguanli/bz/jzsj/202610/W020261027609550686370.png",
+          "w": 591,
+          "h": 808,
+          "kind": "img",
+          "bytes": 57084,
+          "sha256": "dbb9195f34ebf8095bb7247aa90d17d725ff8e8e484ee89f767f22a13aa652b6",
+          "dhash": "0068706000007010",
+          "file_sha256": "e541da55a07c94ce8f891b47e82f5a0d8d1e3ab6a3bd82cd1ae5ed3798f74a26",
+          "captured_at": "2026-12-17T10:27:52"
+        }
+      ],
       "type_label": "政策"
     },
     {
@@ -912,7 +1189,7 @@
       "visibility": "public",
       "author": "工作区核验导入",
       "created_at": "2026-11-19T07:28:16.000Z",
-      "updated_at": "2026-11-26T08:37:04.741Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": null,
       "lon": null,
       "wh_id": null,
@@ -987,11 +1264,25 @@
       "visibility": "public",
       "author": "工作区核验导入",
       "created_at": "2026-11-19T07:28:16.000Z",
-      "updated_at": "2026-11-19 07:28:51",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": null,
       "lon": null,
       "wh_id": null,
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/policy-20260723-bb8576c2/01.jpg",
+          "orig": "https://www.shanghai.gov.cn/cmsres/09/094f96580c874a38a731006dcf8a1459/3d93e41f042b68af27c3eb02de9ac5ef.png",
+          "w": 826,
+          "h": 1169,
+          "kind": "img",
+          "bytes": 49224,
+          "sha256": "bea9e32194feb466c6a27fa33a7c986a1651e2500b1d96ae10eddfc69488c30d",
+          "dhash": "00ece8c00c000002",
+          "file_sha256": "27406da616d2ec00c0d16709574bac63c02be481f3af9261964cd44cfec3201e",
+          "captured_at": "2026-12-17T10:28:00"
+        }
+      ],
       "type_label": "政策"
     },
     {
@@ -1023,11 +1314,38 @@
       "visibility": "public",
       "author": "种子导入",
       "created_at": "2026-11-16T09:05:25.956Z",
-      "updated_at": "2026-12-02T05:17:19.038Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": null,
       "lon": null,
       "wh_id": "",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/policy-20260722-0a559bf3/01.jpg",
+          "orig": "https://www.gov.cn/zhengce/zhengceku/202607/W020260722542905174791_ORIGIN.jpg",
+          "w": 640,
+          "h": 490,
+          "kind": "img",
+          "bytes": 122807,
+          "sha256": "543486dd06d7d9fa637e493ba279e63a881f454b1ffdfd2b2592c4a35c26a92a",
+          "dhash": "704c99bb89cb8dc5",
+          "file_sha256": "a60bbbd7601189fe7d5d337fc9b6ca9abd62e0ecf91fa14309094db2dfbd12b0",
+          "captured_at": "2026-12-17T10:28:04"
+        },
+        {
+          "file": "02.jpg",
+          "src": "/public/photos/policy-20260722-0a559bf3/02.jpg",
+          "orig": "https://www.gov.cn/zhengce/zhengceku/202607/W020260722542905448432_ORIGIN.png",
+          "w": 640,
+          "h": 809,
+          "kind": "img",
+          "bytes": 604993,
+          "sha256": "e9c23633f392000cfc5694c5abafd310710ff745b44bf328f801fb8d03b81d5d",
+          "dhash": "38d8a2e0c8c0d8ca",
+          "file_sha256": "e88c4f57ea23c9dbdc08e75379461e496049b9d8b52b572209c57a7dda091285",
+          "captured_at": "2026-12-17T10:28:04"
+        }
+      ],
       "type_label": "政策"
     },
     {
@@ -1131,11 +1449,38 @@
       "visibility": "public",
       "author": "种子导入",
       "created_at": "2026-11-16T09:05:26.092Z",
-      "updated_at": "2026-12-02T05:17:19.155Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": null,
       "lon": null,
       "wh_id": "",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/policy-20260528-cbdca719/01.jpg",
+          "orig": "https://www.gov.cn/zhengce/zhengceku/202605/W020260528684044028735.jpg",
+          "w": 900,
+          "h": 680,
+          "kind": "img",
+          "bytes": 149465,
+          "sha256": "637786fa95663563e6eaa6ffd18f0be1f886b9e288bc753237354fdd75e04f3b",
+          "dhash": "7cc5c585c5c5c585",
+          "file_sha256": "06069e04ce8e0f8e92dab30f78eb0971d5a0ea325aa858f5cf518476eb2e1544",
+          "captured_at": "2026-12-17T10:28:16"
+        },
+        {
+          "file": "02.jpg",
+          "src": "/public/photos/policy-20260528-cbdca719/02.jpg",
+          "orig": "https://www.gov.cn/zhengce/zhengceku/202605/W020260528684044169222.jpg",
+          "w": 900,
+          "h": 250,
+          "kind": "img",
+          "bytes": 119960,
+          "sha256": "773449c05c9ff2e7e238fc26162a4474eba7d06c51b893e5e3b44f08a50d06fd",
+          "dhash": "71f290909b56d201",
+          "file_sha256": "fe105fe4fe6f28573e50bddb58385d70ff0923607781680556eaff8aa1b5b0d7",
+          "captured_at": "2026-12-17T10:28:16"
+        }
+      ],
       "type_label": "政策"
     },
     {
@@ -1206,7 +1551,7 @@
       "visibility": "public",
       "author": "种子导入",
       "created_at": "2026-11-16T09:05:28.353Z",
-      "updated_at": "2026-12-02T05:17:21.180Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": null,
       "lon": null,
       "wh_id": "",
@@ -1300,7 +1645,7 @@
       "visibility": "public",
       "author": "工作区核验导入",
       "created_at": "2026-11-25T09:20:57.507Z",
-      "updated_at": "2026-11-26T08:37:04.741Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": null,
       "lon": null,
       "wh_id": "",
@@ -1430,11 +1775,25 @@
       "visibility": "public",
       "author": "种子导入",
       "created_at": "2026-12-02T03:44:50.072Z",
-      "updated_at": "2026-12-02T05:17:21.563Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": null,
       "lon": null,
       "wh_id": "",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20260303-e175e70a/01.jpg",
+          "orig": "https://q6.itc.cn/q_70/images03/20260303/eaa9fd1c10dc43b2bdd977f5e10d7815.jpeg",
+          "w": 1080,
+          "h": 810,
+          "kind": "og",
+          "bytes": 169954,
+          "sha256": "e31ae68759bc9c00ac2af8e74d08ee70acf98c467334373c0edaba6bbe5bc19f",
+          "dhash": "008387879f8d034f",
+          "file_sha256": "d48b37dbcb0a9017a9c839c93b7249211e3705374fdbc77b9ea1d2cfcdbb25dc",
+          "captured_at": "2026-12-17T10:28:42"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -1922,11 +2281,64 @@
       "visibility": "public",
       "author": "种子导入",
       "created_at": "2026-12-02T03:44:49.888Z",
-      "updated_at": "2026-12-02T05:17:21.438Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": null,
       "lon": null,
       "wh_id": "",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20250723-5069da6d/01.jpg",
+          "orig": "https://cdn.sanity.io/images/tdsln6f3/production/b1f4344cea538881a6a7cb6a5a91dcc7c0fb8d5d-2000x2434.jpg",
+          "w": 2000,
+          "h": 2434,
+          "kind": "og",
+          "bytes": 834807,
+          "sha256": "a37d250b1b6587b473e5acb9f08469a647687ffbb9cd709f8c244d150134f748",
+          "dhash": "1410612123323022",
+          "file_sha256": "49e10d5cdacec4d9c826cc5b3f326f7d7a0125c3b725f5ab0358b87fa418149e",
+          "captured_at": "2026-12-17T10:30:19"
+        },
+        {
+          "file": "02.jpg",
+          "src": "/public/photos/case-20250723-5069da6d/02.jpg",
+          "orig": "https://cdn.sanity.io/images/tdsln6f3/production/b34e4c7b79aced50d0f0a8bda758c5e281716ee9-1996x2811.webp",
+          "w": 1996,
+          "h": 2811,
+          "kind": "jsonld",
+          "bytes": 209570,
+          "sha256": "6f204afeedb0a0dac773b0cb1fe809744a534311b5859851b4f178da75091092",
+          "dhash": "262a47050d585c0c",
+          "file_sha256": "b34d768579ccb5d72d3b7d5c3d15041b01de5afa32d75df528593420b76e7ea8",
+          "captured_at": "2026-12-17T10:30:19"
+        },
+        {
+          "file": "03.jpg",
+          "src": "/public/photos/case-20250723-5069da6d/03.jpg",
+          "orig": "https://cdn.sanity.io/images/tdsln6f3/production/8257089726ca138227c557df40a2a6fccff0cb27-2560x3005.jpg",
+          "w": 2560,
+          "h": 3005,
+          "kind": "jsonld",
+          "bytes": 149631,
+          "sha256": "cef50f4eb68441442c1d57951690a106a48ddf8f5c52266c1b49b0eb3c4dc0b6",
+          "dhash": "bcbc8e8e9a9ae2e2",
+          "file_sha256": "297541d0f0b2ddee4723add69bf2b37cd7a7f48f9c33e3d111c2e69d1957244c",
+          "captured_at": "2026-12-17T10:30:19"
+        },
+        {
+          "file": "04.jpg",
+          "src": "/public/photos/case-20250723-5069da6d/04.jpg",
+          "orig": "https://www.bofill.com/_next/image/?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Ftdsln6f3%2Fproduction%2Fb1f4344cea538881a6a7cb6a5a91dcc7c0fb8d5d-2000x2434.jpg&w=2560&q=75",
+          "w": 2000,
+          "h": 2434,
+          "kind": "img",
+          "bytes": 788724,
+          "sha256": "d6283e0061716ed8c9c4eb2def559775af2c6cff25c4ab831e54820c2c3b686f",
+          "dhash": "1410612123323022",
+          "file_sha256": "a78164acc9055f1daa04a3bffb16db8c8609c39bccf02ac9e96bb1b50b92e46d",
+          "captured_at": "2026-12-17T10:30:19"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -2346,7 +2758,7 @@
       "visibility": "public",
       "author": "工作区核验导入",
       "created_at": "2026-11-19T07:28:16.000Z",
-      "updated_at": "2026-11-26T08:37:04.741Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": null,
       "lon": null,
       "wh_id": null,
@@ -2544,7 +2956,7 @@
       "visibility": "public",
       "author": "种子导入",
       "created_at": "2026-11-16T09:05:28.286Z",
-      "updated_at": "2026-12-02T05:17:21.130Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": null,
       "lon": null,
       "wh_id": "",
@@ -2752,11 +3164,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:06.221Z",
-      "updated_at": "2026-11-18T07:49:12.675Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 3.8042916667,
       "lon": 113.7807666667,
       "wh_id": "1014",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20241201-51c8a196/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1014_0001-1200-630-20230704105523-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 114930,
+          "sha256": "ac35677184bc6a6d1b3d00aaeb58b4198e5f882735dcd96711b42a511bac73c3",
+          "dhash": "080000090d2747c3",
+          "file_sha256": "39b6099cfe9673b060ba92d45805dde0b592f3541434698b8cee1e8bb9efe3d7",
+          "captured_at": "2026-12-17T10:32:22"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -2788,11 +3214,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:04.964Z",
-      "updated_at": "2026-11-18T07:49:12.032Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 39.8897222222,
       "lon": 102.2894444444,
       "wh_id": "1638",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20241201-8d6b9c9a/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1638_0015-1200-630-20240604175853-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 115914,
+          "sha256": "fca1fef31c0eb7b7f2f835d92fc002d151e09b8e7c78a7b3c35fa8d99b0a58fa",
+          "dhash": "6125555725771b1f",
+          "file_sha256": "14fda525001a37a4fc2a24aa2dac86431bc06685eefee9f1d596fe16d59f051d",
+          "captured_at": "2026-12-17T10:32:21"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -2859,11 +3299,25 @@
       "visibility": "public",
       "author": "种子导入",
       "created_at": "2026-11-16T09:05:27.868Z",
-      "updated_at": "2026-12-02T05:17:20.728Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": null,
       "lon": null,
       "wh_id": "",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/policy-20241124-717f48ab/01.jpg",
+          "orig": "https://www.gov.cn/zhengce/zhengceku/202411/W020241124479308317820.jpg",
+          "w": 800,
+          "h": 574,
+          "kind": "img",
+          "bytes": 90091,
+          "sha256": "4706f595a828b9c673e40e3fdcd38fc4437a9d0e786341fa3779b1588065bc95",
+          "dhash": "eaeeee7a7aceeee0",
+          "file_sha256": "d03fb9b04e304924f160a98fbdfb9b5bd26754f4d0c6ee9c6619d2f27074ab5a",
+          "captured_at": "2026-12-17T10:32:34"
+        }
+      ],
       "type_label": "政策"
     },
     {
@@ -3143,11 +3597,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:05.023Z",
-      "updated_at": "2026-11-18T07:49:12.053Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 22.1841666667,
       "lon": 100.0075,
       "wh_id": "1665",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20231201-2933079b/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1665_0003-1200-630-20231020101434-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 76956,
+          "sha256": "a4720a2ceb59a535f7605bae613b619974b6cd9a51b61415ac6c5720e80755e1",
+          "dhash": "070f0e7ce2e8d8f9",
+          "file_sha256": "d44b14300b70fb9ef4ac2cbd832eaa15b5ceab9c9b3aae4acc0f06872da763d8",
+          "captured_at": "2026-12-17T10:33:17"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -3184,7 +3652,7 @@
       "visibility": "public",
       "author": "工作区核验导入",
       "created_at": "2026-11-19T07:28:16.000Z",
-      "updated_at": "2026-11-26T08:37:04.741Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": null,
       "lon": null,
       "wh_id": null,
@@ -3352,11 +3820,64 @@
       "visibility": "public",
       "author": "种子导入",
       "created_at": "2026-12-02T03:44:49.160Z",
-      "updated_at": "2026-12-02T05:17:21.080Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": null,
       "lon": null,
       "wh_id": "",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/policy-20221013-5c0a7441/01.jpg",
+          "orig": "http://www.hqcbdoffice.com/admin/umeditor/php/upload/20221013/16656441154619.png",
+          "w": 646,
+          "h": 262,
+          "kind": "img",
+          "bytes": 456410,
+          "sha256": "bdc479cca768db57f74cee863b6c0ec4fa30821c2f9a75ce5dd52a0d04a1b251",
+          "dhash": "f1f3e2a960705230",
+          "file_sha256": "c2bfe457f33f613515ed4ce563eb75ec5af5a9c782268771efd5629e87be460a",
+          "captured_at": "2026-12-17T10:34:39"
+        },
+        {
+          "file": "02.jpg",
+          "src": "/public/photos/policy-20221013-5c0a7441/02.jpg",
+          "orig": "http://www.hqcbdoffice.com/admin/umeditor/php/upload/20221013/16656441228065.png",
+          "w": 649,
+          "h": 371,
+          "kind": "img",
+          "bytes": 631134,
+          "sha256": "9f1949815c952592b4b10c0024a0af6f1cca7c99557b360c3c7d3beafae3a597",
+          "dhash": "030e45415dba9d8b",
+          "file_sha256": "27b457481bf1ae7d2c4faebb571679ce00ba8fc713be6ba445c964062cdaf7f9",
+          "captured_at": "2026-12-17T10:34:39"
+        },
+        {
+          "file": "03.jpg",
+          "src": "/public/photos/policy-20221013-5c0a7441/03.jpg",
+          "orig": "http://www.hqcbdoffice.com/admin/umeditor/php/upload/20221013/16656441312304.png",
+          "w": 639,
+          "h": 448,
+          "kind": "img",
+          "bytes": 674846,
+          "sha256": "d9f3f8b5fb5ac7ef11b7d18892e98d083e602a98619d51ec03d269f8e213041e",
+          "dhash": "2b5d5b1b1b95e3d9",
+          "file_sha256": "1797255a9bda74984de90978229681622fd7eb5a8674bc335e45830f5e9b57a9",
+          "captured_at": "2026-12-17T10:34:39"
+        },
+        {
+          "file": "04.jpg",
+          "src": "/public/photos/policy-20221013-5c0a7441/04.jpg",
+          "orig": "http://www.hqcbdoffice.com/admin/umeditor/php/upload/20221013/16656441407915.png",
+          "w": 641,
+          "h": 432,
+          "kind": "img",
+          "bytes": 537306,
+          "sha256": "d6c0d4deff41f2b4fbfb98eb23b8c0c5439a7a6fe23fe676ee075018adae3a02",
+          "dhash": "9ef28e9296a68a8a",
+          "file_sha256": "e3b9431f55614dd0e0f5ef64e287337eef7513cd0fe0d36d7a70432613009d3e",
+          "captured_at": "2026-12-17T10:34:39"
+        }
+      ],
       "type_label": "政策"
     },
     {
@@ -3458,11 +3979,38 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:04.780Z",
-      "updated_at": "2026-11-18T07:49:11.956Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 24.7102777778,
       "lon": 118.444166667,
       "wh_id": "1561",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20211201-9e73133b/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1561_0023-1200-630-20221005173322-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 77494,
+          "sha256": "78dac9d9307dfd50264d947bc2aeb778eeae503db9eac875fa104c60bdc911e8",
+          "dhash": "e2e0f094080c78b2",
+          "file_sha256": "a33bc331096ecb7b4a12589272b8c096374c21dc637fb1d9a8e9b264d53f7833",
+          "captured_at": "2026-12-17T10:34:58"
+        },
+        {
+          "file": "02.jpg",
+          "src": "/public/photos/case-20211201-9e73133b/02.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/activity_47-384-216-20251110133619.webp",
+          "w": 384,
+          "h": 216,
+          "kind": "img",
+          "bytes": 8738,
+          "sha256": "f0551851a91e617a599d101c8f185caa4292e963b5555fb4fc797507ce3e79ce",
+          "dhash": "2e1e1e0e0e0e569c",
+          "file_sha256": "f534a4817a4e57069e9f18184c8898bc4c4735ee907cbf6c23a046be548ce1e3",
+          "captured_at": "2026-12-17T10:34:58"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -3529,11 +4077,38 @@
       "visibility": "public",
       "author": "种子导入",
       "created_at": "2026-11-16T09:05:28.228Z",
-      "updated_at": "2026-12-02T05:17:21.030Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": null,
       "lon": null,
       "wh_id": "",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/policy-20211108-eba843d9/01.jpg",
+          "orig": "https://www.gov.cn/zhengce/zhengceku/2021-11/08/W020230201298284097662.jpg",
+          "w": 650,
+          "h": 857,
+          "kind": "img",
+          "bytes": 428944,
+          "sha256": "f547826f84bc72b62c927e74179258ec0edb37492ba0fbdc53ace722bb227166",
+          "dhash": "ec878383c7838f8f",
+          "file_sha256": "12c7cdab842631758c1d3428c084bbcc91f715027a04af2e2b63e538249422fc",
+          "captured_at": "2026-12-17T10:35:09"
+        },
+        {
+          "file": "02.jpg",
+          "src": "/public/photos/policy-20211108-eba843d9/02.jpg",
+          "orig": "https://www.gov.cn/zhengce/zhengceku/2021-11/08/W020230201298284236997.jpg",
+          "w": 650,
+          "h": 503,
+          "kind": "img",
+          "bytes": 458372,
+          "sha256": "96744d8cccb91842a1ddfd0e87b4452f4ae189376546c84111d9816957c3b08f",
+          "dhash": "7189d33785d6aa46",
+          "file_sha256": "9f5c79dd68174d23d983b6ed1d607ed0c5cb619312ce9482e875cb3670bc485e",
+          "captured_at": "2026-12-17T10:35:09"
+        }
+      ],
       "type_label": "政策"
     },
     {
@@ -3635,11 +4210,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:04.922Z",
-      "updated_at": "2026-11-18T07:49:12.002Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 31.5129166667,
       "lon": 121.999388889,
       "wh_id": "1606",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20191201-a3acfb84/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1606_0015-1200-630-20221005164634-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 31036,
+          "sha256": "e97ff0252b954260b774a2d3e3c0d6be5dbac71ad0f253549ab1f0595547a4d7",
+          "dhash": "07073747075f4737",
+          "file_sha256": "90ae15eaeb9ada61b7c7a087b3a607de3cae93e3d94ee4b0f18d775ace1ddb40",
+          "captured_at": "2026-12-17T10:35:25"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -3671,11 +4260,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:04.830Z",
-      "updated_at": "2026-11-18T07:49:11.982Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 30.39555,
       "lon": 119.990827778,
       "wh_id": "1592",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20191201-217923a5/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1592_0001-1200-630-20180301113717-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 168510,
+          "sha256": "b7dcc186b0efa0f7d82163206bc1ddc7e3f7761ccb08e8a202c4b3893b6e03d4",
+          "dhash": "800070c9bbad3563",
+          "file_sha256": "282815362edcdc1f3846d56978f6aa12dd574b95444a028be932eee03d634cb1",
+          "captured_at": "2026-12-17T10:35:23"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -3707,11 +4310,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:04.738Z",
-      "updated_at": "2026-11-18T07:49:11.924Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 27.8955555556,
       "lon": 108.68,
       "wh_id": "1559",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20181201-8aa9b7d5/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1559_0001-1200-630-20180221141800-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 48118,
+          "sha256": "7777a2bfcd7b7f5c8fa69eabd4bfc278c1767c6563ed1ec3284faa6712ffce4c",
+          "dhash": "03060a6be88b4cf8",
+          "file_sha256": "381e5190b2220f7f4c5b3414e81ee186c354179755f99d0e2d3cef01c85f4696",
+          "captured_at": "2026-12-17T10:35:27"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -3743,11 +4360,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:04.697Z",
-      "updated_at": "2026-11-18T07:49:11.897Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 24.4475,
       "lon": 118.0619444444,
       "wh_id": "1541",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20171201-23f0ef42/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1541_0147-1200-630-20241025173022-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 122190,
+          "sha256": "5c5a1b94be13a35ff6b4579635db757c67e268ec2303c0bff99bd0854a9f3b49",
+          "dhash": "270a6755878e5d36",
+          "file_sha256": "1cf3839236dc4847893a4bdf6cb6c89d432a90e39753910879e6870dcef8af5d",
+          "captured_at": "2026-12-17T10:35:39"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -3779,11 +4410,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:04.645Z",
-      "updated_at": "2026-11-18T07:49:11.873Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 35.3802777778,
       "lon": 92.4391666667,
       "wh_id": "1540",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20171201-0ed555f7/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1540_0001-1200-630-20250922154048-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 45384,
+          "sha256": "e9c472a1fb3da81cdebae783e1b34e4a3a780446f2b8f5d2f8ff6e1816b98325",
+          "dhash": "465d1c0b8e7f2702",
+          "file_sha256": "a4c0110c2ecebe64ed6a8893d7eca7758d893dcd54e7e7dc577524b445579727",
+          "captured_at": "2026-12-17T10:35:36"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -3815,11 +4460,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:04.579Z",
-      "updated_at": "2026-11-18T07:49:11.840Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 31.4630555556,
       "lon": 110.509166667,
       "wh_id": "1509",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20161201-8dbb847d/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1509_0001-1200-630-20160616154857-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 100382,
+          "sha256": "37a37511f37a8e8b37db2c1b8d95335d481864c3aed26fecb4d38c121da084e3",
+          "dhash": "bab2b3babb959519",
+          "file_sha256": "ae722c90f0c24c359046dbb6dabaf4ebadab94885b2659cc7a8b8388ecc3c599",
+          "captured_at": "2026-12-17T10:35:45"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -3851,11 +4510,38 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:04.488Z",
-      "updated_at": "2026-11-18T07:49:11.807Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 22.2555555556,
       "lon": 107.031388889,
       "wh_id": "1508",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20161201-08b49b5c/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1508_0002-1200-630-20220208174831-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 66780,
+          "sha256": "8694821899881d7227180985f5796275e0a94605d4076029ccea66c46e234bf9",
+          "dhash": "4191e6271f5f6d23",
+          "file_sha256": "7be65ee182f23f838a8efb777303afb9f5555f2e00f55c9105861624832d1344",
+          "captured_at": "2026-12-17T10:35:42"
+        },
+        {
+          "file": "02.jpg",
+          "src": "/public/photos/case-20161201-08b49b5c/02.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/activity_477-384-216-20260202113330.webp",
+          "w": 384,
+          "h": 216,
+          "kind": "img",
+          "bytes": 15912,
+          "sha256": "09a9de4e9ddd637eb9a51d78bd1bf78555fff137b33341dce0987415fba98022",
+          "dhash": "962a2a292d231740",
+          "file_sha256": "ebe0149ef174c51a1b9dd0b2a143bbd083af767a97eef8ad7e3fd607f2c5b2f5",
+          "captured_at": "2026-12-17T10:35:42"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -3891,11 +4577,90 @@
       "visibility": "public",
       "author": "种子导入",
       "created_at": "2026-12-02T03:44:50.145Z",
-      "updated_at": "2026-12-02T05:17:21.646Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": null,
       "lon": null,
       "wh_id": "",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20160602-71308394/01.jpg",
+          "orig": "https://blog.historicenvironment.scot/wp-content/uploads/2016/05/SA_SummerSchool-Conservation_044-1024x684.jpg",
+          "w": 1024,
+          "h": 684,
+          "kind": "og",
+          "bytes": 144688,
+          "sha256": "d7a905fec6e738ea69e49d624ff5b104aa6328ea81a6f09690cb4a189c868b3e",
+          "dhash": "199c34531d098381",
+          "file_sha256": "75cf74723c2cb99276eb04176d38afd355c11977e663425c842e14d39dc5d798",
+          "captured_at": "2026-12-17T10:36:00"
+        },
+        {
+          "file": "02.jpg",
+          "src": "/public/photos/case-20160602-71308394/02.jpg",
+          "orig": "https://blog.historicenvironment.scot/wp-content/uploads/2016/05/scsy_SummerSchool250614_069-1100x500.jpg",
+          "w": 1100,
+          "h": 500,
+          "kind": "img",
+          "bytes": 84781,
+          "sha256": "e1e2ab713a067e9654a859760661a39c359c23cc87441f6420d2cec9a2a467e0",
+          "dhash": "b191c3a6a6a7bf9e",
+          "file_sha256": "e1df571f08251b084cb076ca2628cb690a9e9240c2985d11da60faac4581453a",
+          "captured_at": "2026-12-17T10:36:00"
+        },
+        {
+          "file": "03.jpg",
+          "src": "/public/photos/case-20160602-71308394/03.jpg",
+          "orig": "https://blog.historicenvironment.scot/wp-content/uploads/2016/05/scsy_SummerSchool250614_062-1100x500.jpg",
+          "w": 1100,
+          "h": 500,
+          "kind": "img",
+          "bytes": 130508,
+          "sha256": "e4e1a8a8e3ad4a687e1a94967f948d26e441da5c521c8a4254950df9a5b75f86",
+          "dhash": "939c793539183539",
+          "file_sha256": "298470f0f723a0a7390e465150209908ab51f704c0639845d1284baa3653c29c",
+          "captured_at": "2026-12-17T10:36:00"
+        },
+        {
+          "file": "04.jpg",
+          "src": "/public/photos/case-20160602-71308394/04.jpg",
+          "orig": "https://blog.historicenvironment.scot/wp-content/uploads/2016/05/scsy_SummerSchool250614_058-1100x500.jpg",
+          "w": 1100,
+          "h": 500,
+          "kind": "img",
+          "bytes": 71671,
+          "sha256": "7d2e993c483ddc4faf221a11c99b852fe06cbcba44bdee1e61365ca02f9e8c2e",
+          "dhash": "cce6e2f3f1f3f2ec",
+          "file_sha256": "fa2f645d3ec34845d53ba3e76e6ca733f308374b8436f32beb04a196889feb83",
+          "captured_at": "2026-12-17T10:36:00"
+        },
+        {
+          "file": "05.jpg",
+          "src": "/public/photos/case-20160602-71308394/05.jpg",
+          "orig": "https://blog.historicenvironment.scot/wp-content/uploads/2016/05/scsy_SummerSchool250614_023-1100x500.jpg",
+          "w": 1100,
+          "h": 500,
+          "kind": "img",
+          "bytes": 135542,
+          "sha256": "61d164e802e46c0809ed319a61a5915003f6cbfbda81946126694a60e261cdbb",
+          "dhash": "84363657776f4f2f",
+          "file_sha256": "43ddfa621dcf8a7e5971f516e3c4be44c7a10104d276f929c18f54cdd4db9223",
+          "captured_at": "2026-12-17T10:36:00"
+        },
+        {
+          "file": "06.jpg",
+          "src": "/public/photos/case-20160602-71308394/06.jpg",
+          "orig": "https://blog.historicenvironment.scot/wp-content/uploads/2016/05/scsy_SummerSchool250614_015-1100x500.jpg",
+          "w": 1100,
+          "h": 500,
+          "kind": "img",
+          "bytes": 159119,
+          "sha256": "a935c038154c25082468d5e7641a0b016b711ec79f3319088f92fe28b116b111",
+          "dhash": "6369232b79d99298",
+          "file_sha256": "d8b99b051770b230d36cbd25b32ebf0dd163364d0e97ebbe84772ac587a5d7bd",
+          "captured_at": "2026-12-17T10:36:00"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -3927,11 +4692,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:06.653Z",
-      "updated_at": "2026-11-18T07:49:12.856Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 37.9116666667,
       "lon": 27.3336111111,
       "wh_id": "1018",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20151201-e60fb1db/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1018_0016-1200-630-20150610152534-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 192270,
+          "sha256": "1a5e78a8e88e73ae7c3d817a81d520632655fa1a59b235850ee2b28399033bd3",
+          "dhash": "6a7e37cb589d23a7",
+          "file_sha256": "96eb9a2ee7316f7b039a3a601a58e11a163f16a62df1ba0747755bd4afbdbda3",
+          "captured_at": "2026-12-17T10:36:04"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -3963,11 +4742,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:04.422Z",
-      "updated_at": "2026-11-18T07:49:11.782Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 27.8116666667,
       "lon": 106.8169444444,
       "wh_id": "1474",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20151201-944a5cb1/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1474_0014-1200-630-20150610113254-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 83538,
+          "sha256": "4c274b551999e33c47e782f7d7c08151005958b7297f4c50e5789aefa16ee9aa",
+          "dhash": "9531317927114921",
+          "file_sha256": "6d10c29d2832f7e6bf687ff7dd3498b1e8e75dc4837cab5100373bedb57d8ecb",
+          "captured_at": "2026-12-17T10:36:02"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -3999,11 +4792,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:04.372Z",
-      "updated_at": "2026-11-18T07:49:11.757Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 29.8747222222,
       "lon": 121.557222222,
       "wh_id": "1443",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20141201-c04565df/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1443_0006-1200-630-20241125102118-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 80780,
+          "sha256": "ab1ae655717f5762d7c1dd33ee431237af3eb7aa44b2f2eefa99b2582818b50f",
+          "dhash": "00010f1e1e9d0f0f",
+          "file_sha256": "394e6786009c0749aa6841dbfc3456e76c2e49f0583995cf6144536c66609659",
+          "captured_at": "2026-12-17T10:36:08"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -4035,11 +4842,38 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:04.330Z",
-      "updated_at": "2026-11-18T07:49:11.731Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 33.1588888889,
       "lon": 107.291111111,
       "wh_id": "1442",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20141201-7daf5b3d/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1442_0008-1200-630-20140622125232-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 49998,
+          "sha256": "c6b2c5b32bed8965db7ff697456829298f9fd45dfed7a4b08fb494d92ab89ee2",
+          "dhash": "010101a3572a3625",
+          "file_sha256": "a14726c7c52b03bee6b4a019f2cb5e465622bb9580555d2bbed74ef5ac4e8389",
+          "captured_at": "2026-12-17T10:36:06"
+        },
+        {
+          "file": "02.jpg",
+          "src": "/public/photos/case-20141201-7daf5b3d/02.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/event_1531-384-216-20200818192330.webp",
+          "w": 384,
+          "h": 216,
+          "kind": "img",
+          "bytes": 23096,
+          "sha256": "07389bd73afb5d711015047a477fb8d2992de1fbbd6ca9ed244153c58923e603",
+          "dhash": "cb36187ceaebeb4b",
+          "file_sha256": "b2e5a24c50cb1068ee644e5f93bd1806301e07c877a7121209400b7e644b44a7",
+          "captured_at": "2026-12-17T10:36:06"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -4071,11 +4905,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:04.287Z",
-      "updated_at": "2026-11-18T07:49:11.707Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 41.9683333333,
       "lon": 80.3541666667,
       "wh_id": "1414",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20131201-889de43c/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1414_0005-1200-630-20230112113253-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 87602,
+          "sha256": "caac428a931b241a80402846a4e44d033541399d7674e5be51a744624899eea4",
+          "dhash": "040c79d00ba46c65",
+          "file_sha256": "ae8f9619896c87ca2ff074881d0a96993e9e836afc3d936e9462e81588d7ea1d",
+          "captured_at": "2026-12-17T10:36:13"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -4107,11 +4955,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:03.612Z",
-      "updated_at": "2026-11-18T07:49:11.363Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 23.0932777778,
       "lon": 102.7799805556,
       "wh_id": "1111",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20131201-6152c67c/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1111_0014-1200-630-20221003165412-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 60872,
+          "sha256": "b26c715853aba387ab79f739610f772feea1e64b912f7923239e796db569abd3",
+          "dhash": "0d1d8fcef3ec8a9d",
+          "file_sha256": "d5ddc7e73b22bda301de2a597e1b0692dacc75589b1101a3c473043178a16174",
+          "captured_at": "2026-12-17T10:36:11"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -4143,11 +5005,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:04.245Z",
-      "updated_at": "2026-11-18T07:49:11.681Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 42.358,
       "lon": 116.1851277778,
       "wh_id": "1389",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20121201-9321715e/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1389_0006-1200-630-20221003165742-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 73608,
+          "sha256": "9c77873c801e002723ce0d34eb9fe0f057000be6d3baf2564ea17c63c97b92c3",
+          "dhash": "3b3b3f171012cf25",
+          "file_sha256": "27f3aa4129afda730b8031afc5165e4149ed8d92dece2b9a146d441c396f4844",
+          "captured_at": "2026-12-17T10:36:18"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -4179,11 +5055,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:04.203Z",
-      "updated_at": "2026-11-18T07:49:11.657Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 24.6688888889,
       "lon": 102.9772222222,
       "wh_id": "1388",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20121201-eddc3e59/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1388_0006-1200-630-20221003102302-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 2736854,
+          "sha256": "323f693709db3ef7e0ee587122636d44128c7cd88fda2a33b1b81764a2bfd29d",
+          "dhash": "ad8e8494da768c45",
+          "file_sha256": "2a40454f31962328308634def3ab775adb7753569ced2c0a5ef2b16658b589b3",
+          "captured_at": "2026-12-17T10:36:16"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -4215,11 +5105,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:04.108Z",
-      "updated_at": "2026-11-18T07:49:11.615Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 30.2375,
       "lon": 120.1408333333,
       "wh_id": "1334",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20111201-7b23718c/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1334_0003-1200-630-20230117103357-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 74020,
+          "sha256": "8ad0b0d6e611304780ca684386e40206ac80aaee3bea0155c613bcc062f1814b",
+          "dhash": "4200010301030303",
+          "file_sha256": "14f5dd4b1d1daf8e18efe9240c70707ec587dbe0f95bcedbe55dc0c527889e96",
+          "captured_at": "2026-12-17T10:36:20"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -4251,11 +5155,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:04.158Z",
-      "updated_at": "2026-11-18T07:49:11.634Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 24.9652777778,
       "lon": 113.7033333333,
       "wh_id": "1335",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20101201-2d7d9893/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1335_0001-1200-630-20151104163144-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 53188,
+          "sha256": "6ce8457e5e75f9ff1426a1aeccc436f79886c63b2f6e73cfd3af6fc3e7cbd27b",
+          "dhash": "645c727054d2a1c0",
+          "file_sha256": "6dd1555f9907bb98a4912b6ddaeaf780b6d353122ffa0f2f1dac14e25b920f87",
+          "captured_at": "2026-12-17T10:36:25"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -4287,11 +5205,38 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:04.058Z",
-      "updated_at": "2026-11-18T07:49:11.592Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 34.3997138889,
       "lon": 113.1412444444,
       "wh_id": "1305",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20101201-5788c0c1/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1305_0001-1200-630-20100728180405-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 180776,
+          "sha256": "81f0ad36439a555871ec6360c425c19632de1b80a4025e22ca21d1eca26a91bc",
+          "dhash": "fefcf879b8313271",
+          "file_sha256": "c42539c73763b3825b760f2c280ec8c4efa3713f280d1332998c4496a9f565cb",
+          "captured_at": "2026-12-17T10:36:23"
+        },
+        {
+          "file": "02.jpg",
+          "src": "/public/photos/case-20101201-5788c0c1/02.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/activity_19-384-216-20220428071921.webp",
+          "w": 384,
+          "h": 216,
+          "kind": "img",
+          "bytes": 9122,
+          "sha256": "ea0734a15146b205ac343c2640b7c70d8ff9b019170bbb30ab8ffdd8ddc5942a",
+          "dhash": "198d0c4c0d179797",
+          "file_sha256": "05274f23d0cc58115459efd6ac1de493dd1dcc39ab9d7e4e4be1462ffd05982b",
+          "captured_at": "2026-12-17T10:36:23"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -4323,11 +5268,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:03.949Z",
-      "updated_at": "2026-11-18T07:49:11.550Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 38.8822222222,
       "lon": 113.3494444444,
       "wh_id": "1279",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20091201-a08b9a0f/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1279_0029-1200-630-20241025120657-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 174702,
+          "sha256": "09b0750e6954ce3f31f4a8a24387abf5a857579135e96384034da635cec27c0a",
+          "dhash": "4b9f534d6a2c1917",
+          "file_sha256": "c0981bb20bf3826be38c20f928abc75e35e2303a4ea6ded2ceb528d70782a493",
+          "captured_at": "2026-12-17T10:36:29"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -4359,11 +5318,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:03.999Z",
-      "updated_at": "2026-11-18T07:49:11.573Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 28.9158333333,
       "lon": 118.0644444444,
       "wh_id": "1292",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20081201-1bbe828b/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1292_0013-1200-630-20231018164434-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 127390,
+          "sha256": "1954633655e411a25e3bdbcfcab48ce6159363825ac2fec925ef3d6eb2b6e259",
+          "dhash": "1113327ac48c84cc",
+          "file_sha256": "c81d6d427871ecdd710c2c6edfa5ced25a4d162cb0d64d81d12f08131102c585",
+          "captured_at": "2026-12-17T10:36:34"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -4395,11 +5368,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:03.738Z",
-      "updated_at": "2026-11-18T07:49:11.424Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 24.5508333333,
       "lon": 116.9002777778,
       "wh_id": "1113",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20081201-fa6f7136/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1113_0019-1200-630-20251212132717-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 88428,
+          "sha256": "ddbf6d6e58631a5b17b3dbebaeea44c7855a67a8c1f7b7e50bede45df3784b65",
+          "dhash": "c10341070d3d1f1e",
+          "file_sha256": "8ba3843a2e2041f72298018a6ba2db53e5133116bc17e99fd3f4bf7ecd06392f",
+          "captured_at": "2026-12-17T10:36:31"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -4431,11 +5418,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:03.899Z",
-      "updated_at": "2026-11-18T07:49:11.523Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 24.7177777778,
       "lon": 103.344166667,
       "wh_id": "1248",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20071201-ffc308d0/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1248_0019-1200-630-20151104162916-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 152676,
+          "sha256": "640a43b10d9f75097f7e01f17e68bf40e36d4d4bd9b4f0eebba2dcc06634de32",
+          "dhash": "0d1c24321b8a4e0c",
+          "file_sha256": "b6f45f7fac3cce918d475c26cfe73a72ed41434aac4e7bce49115f821d49d4ee",
+          "captured_at": "2026-12-17T10:36:38"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -4467,11 +5468,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:03.679Z",
-      "updated_at": "2026-11-18T07:49:11.399Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 22.258774,
       "lon": 112.525727,
       "wh_id": "1112",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20071201-549c67ad/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1112_0013-1200-630-20241025113228-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 113950,
+          "sha256": "58968da15b589d65bb211d6443b66a53675f70577c67238cae850b48976865bb",
+          "dhash": "0303070f4fcb8786",
+          "file_sha256": "a5fc82b6294f3cfc1da177d1dc74ae1b787f6eef171cd00d7626a47e6709c1ae",
+          "captured_at": "2026-12-17T10:36:36"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -4503,11 +5518,38 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:03.857Z",
-      "updated_at": "2026-11-18T07:49:11.499Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 30.8333333333,
       "lon": 103,
       "wh_id": "1213",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20061201-5bbc7975/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1213_0001-1200-630-20090928160826-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 123368,
+          "sha256": "d514bfce399a416421036ac38f2fe90af92e807e6031a0fcb5854871d8cb5a63",
+          "dhash": "145d1c4dcd667079",
+          "file_sha256": "f9e89c3830625b9c075c2a84d104adca946512c36fd584eb510f85e4149fef4f",
+          "captured_at": "2026-12-17T10:36:44"
+        },
+        {
+          "file": "02.jpg",
+          "src": "/public/photos/case-20061201-5bbc7975/02.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/activity_578-384-216-20250313153707.webp",
+          "w": 384,
+          "h": 216,
+          "kind": "img",
+          "bytes": 8004,
+          "sha256": "1c4ab7670c6404e04a44ef4e27e315b7a0e328a9803782b3a4a450fa766f4fd6",
+          "dhash": "0b87571fed052131",
+          "file_sha256": "d91c0ff35b511c54557e5ef1180324f02c15841eaa2544516491172f032fb06c",
+          "captured_at": "2026-12-17T10:36:44"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -4539,11 +5581,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:03.780Z",
-      "updated_at": "2026-11-18T07:49:11.449Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 36.121978,
       "lon": 114.325162,
       "wh_id": "1114",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20061201-d49a874d/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1114_0001-1200-630-20171120115638-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 57370,
+          "sha256": "08ee4ca0a7f4955f1e38cc0b7226ff2ac5b76e6d17fc74e9749385165a88a122",
+          "dhash": "c7c55d476d8ca7a7",
+          "file_sha256": "e9b0c31b296c78833c4c4e3b1175580f2086bce8688853dcb1974f1deb8442fc",
+          "captured_at": "2026-12-17T10:36:41"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -4575,11 +5631,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:03.560Z",
-      "updated_at": "2026-11-18T07:49:11.340Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 22.1911111111,
       "lon": 113.5363888889,
       "wh_id": "1110",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20051201-28f81ba9/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1110_0001-1200-630-20151104164222-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 80570,
+          "sha256": "eea1231ed5b4f691d4ef93554037c8e25b173cf4727c7490483cdea9bdaeaf71",
+          "dhash": "52166a727c667762",
+          "file_sha256": "9d796b3e486bc7e044694d7a3c823ae45dbca007c93a514c47017f85b7afc452",
+          "captured_at": "2026-12-17T10:36:46"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -4611,11 +5681,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:07.656Z",
-      "updated_at": "2026-11-18T07:49:13.153Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 43.06666667,
       "lon": 11.55,
       "wh_id": "1026",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20041201-7545a9fb/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1026_0001-1200-630-20151105112939-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 57190,
+          "sha256": "966a2410bd5f3b3f9d8d876949da4c1362761953e621d22c4786dbee86b65b41",
+          "dhash": "0000000043d1411b",
+          "file_sha256": "4d8502b77bc38e551685c31d51f7101fc5d348cbddb6fb1683049c2775f41e52",
+          "captured_at": "2026-12-17T10:37:01"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -4647,11 +5731,51 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:07.113Z",
-      "updated_at": "2026-11-18T07:49:13.082Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 71.18888889,
       "lon": -179.7152778,
       "wh_id": "1023",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20041201-19a5fa75/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1023_0001-1200-630-20151130100938-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 30762,
+          "sha256": "1f0848d1f2d570d27a866300635a9e76da5008db540bc76913d56ec2732f1429",
+          "dhash": "8fc7e3f3e57a598c",
+          "file_sha256": "a25c82ec8f8a41fda145891974042920e0760e947c2be82933656aa8661fbe23",
+          "captured_at": "2026-12-17T10:36:58"
+        },
+        {
+          "file": "02.jpg",
+          "src": "/public/photos/case-20041201-19a5fa75/02.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/activity_548-384-216-20231128185032.webp",
+          "w": 384,
+          "h": 216,
+          "kind": "img",
+          "bytes": 11598,
+          "sha256": "85acb6d9c2bef69e47bc52e0daf673780a39b9522f719548923ce3fdbcf00aea",
+          "dhash": "26a5e29694b6b666",
+          "file_sha256": "d9f8521d328aeb2f6f1cae15fa80a2afc21f4a22caa0d3c4c708cfa8a3f9208f",
+          "captured_at": "2026-12-17T10:36:58"
+        },
+        {
+          "file": "03.jpg",
+          "src": "/public/photos/case-20041201-19a5fa75/03.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/event_1285-384-216-20160218100057.webp",
+          "w": 384,
+          "h": 216,
+          "kind": "img",
+          "bytes": 8078,
+          "sha256": "d78d9c8d48e3ae13f5ad7068573932b383101c01cf1ba8fa129df9fa7417dbc4",
+          "dhash": "cb9733717414d4c7",
+          "file_sha256": "06208960b0e3c80e67d4d6c8f2f0853cbc6b791ce6bd7b4871bab79aafd907a5",
+          "captured_at": "2026-12-17T10:36:58"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -4683,11 +5807,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:05.418Z",
-      "updated_at": "2026-11-18T07:49:12.357Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": -34.3558051153,
       "lon": 18.4750321846,
       "wh_id": "1007",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20041201-7531a7cc/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1007_0022-1200-630-20151105153805-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 302936,
+          "sha256": "9634e165de7a3bb00570aa223eef1fafce4d35c765da3b67a7fe29e716fd60b7",
+          "dhash": "fcf87fc76a2a9acc",
+          "file_sha256": "16176601381ab81f5aedc4c1c3cd62892669cca286ba8fbad687ad23692859be",
+          "captured_at": "2026-12-17T10:36:53"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -4719,11 +5857,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:03.821Z",
-      "updated_at": "2026-11-18T07:49:11.482Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 41.1387222222,
       "lon": 126.176194444,
       "wh_id": "1135",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20041201-8bf8c99b/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1135_0013-1200-630-20241025111022-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 93156,
+          "sha256": "c6e3ff41c7187dfc00370869482b0c4fb8c11052020639ecb3f453b272a67fd2",
+          "dhash": "a19183783d1b1bf4",
+          "file_sha256": "a1841963c69d9789ea626d5ec558b6df9b8c50b68a763633e975b797cd2d7f77",
+          "captured_at": "2026-12-17T10:36:50"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -4755,11 +5907,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:03.526Z",
-      "updated_at": "2026-11-18T07:49:11.323Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 27.895,
       "lon": 98.40638889,
       "wh_id": "1083",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20031201-bd15876c/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1083_0001-1200-630-20131203121642-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 284874,
+          "sha256": "3deb72c5c88ceb2ec2fa340f3d5fdbcc82fa122587a061c1c90a1f14146664c1",
+          "dhash": "03160b0e1e634356",
+          "file_sha256": "52ffcf220050024c85a7fff912f7d0c5c72e6d09c5f8e42902989aacd2d74070",
+          "captured_at": "2026-12-17T10:37:03"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -4791,11 +5957,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:07.374Z",
-      "updated_at": "2026-11-18T07:49:13.103Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 36.7924166667,
       "lon": 14.7057222222,
       "wh_id": "1024",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20021201-295d6dac/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1024_0001-1200-630-20151105110807-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 71016,
+          "sha256": "db983385715815a7f20ba70f978fd07c335b331ade04d70260953503f614d55f",
+          "dhash": "4a61343635a62649",
+          "file_sha256": "bdd4cedfced1594c89071e43feb3101f14f0294c13df01f1cae0315a18fe5ebd",
+          "captured_at": "2026-12-17T10:37:06"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -4827,11 +6007,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:07.714Z",
-      "updated_at": "2026-11-18T07:49:13.186Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 60.60472,
       "lon": 15.63083,
       "wh_id": "1027",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20011201-a25ede0e/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1027_0001-1200-630-20090923170920-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 54844,
+          "sha256": "efbe376d68e9af5b2e7c65be0ed2f3e1bf636f1cda54df04b1bec47649d58cc0",
+          "dhash": "814133899f8f979e",
+          "file_sha256": "c2ced9fa515cad492c482c8bff00bf6cfd0eb48e02c2a68acca8069f817827a3",
+          "captured_at": "2026-12-17T10:37:34"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -4863,11 +6057,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:07.581Z",
-      "updated_at": "2026-11-18T07:49:13.132Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 41.96391667,
       "lon": 12.79625,
       "wh_id": "1025",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20011201-e659ac22/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1025_0006-1200-630-20140623115319-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 121862,
+          "sha256": "bc9663aa843a3e2a3db8bbbd9458dc7d6400f45de050352d44d203200d08901e",
+          "dhash": "9a161c1c1c3d0c0c",
+          "file_sha256": "599d505593de9bd1de6f4de7bb999cd727d0cfe138d2c2c5c8016e4d0b190224",
+          "captured_at": "2026-12-17T10:37:24"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -4899,11 +6107,38 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:06.882Z",
-      "updated_at": "2026-11-18T07:49:13.040Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 0.3297128643,
       "lon": 32.5542099716,
       "wh_id": "1022",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20011201-ad01bde7/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1022_0003-1200-630-20220502002509-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 67622,
+          "sha256": "01a1e4b836318ae01cca69ed04ab308d4990cf412b3d90e363594c7d8389e614",
+          "dhash": "13333f1f33310f0f",
+          "file_sha256": "4bb6aff640f1fdef3fa4f1cd370f732f2fcd646aec95b3f7bbcce809b4ac3e1b",
+          "captured_at": "2026-12-17T10:37:22"
+        },
+        {
+          "file": "02.jpg",
+          "src": "/public/photos/case-20011201-ad01bde7/02.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/activity_1077-384-216-20220509172314.webp",
+          "w": 384,
+          "h": 216,
+          "kind": "img",
+          "bytes": 15588,
+          "sha256": "b22c0190c765b9e2efd1738b618006eeff227290d0d0162d0b6716db2f63a4dd",
+          "dhash": "c64a236755563830",
+          "file_sha256": "5cffd32048b57cd5400af68273c20fa4b061d06bca545c5fa34e56bf1afa3d8a",
+          "captured_at": "2026-12-17T10:37:22"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -4935,11 +6170,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:06.775Z",
-      "updated_at": "2026-11-18T07:49:12.948Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": -18.75,
       "lon": 21.73333333,
       "wh_id": "1021",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20011201-f788ca1b/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1021_0006-1200-630-20130913124205-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 53568,
+          "sha256": "0acaaa7dc0cdd640301be41f187fbeab115cc2ba8b058fba32361366a49a0c48",
+          "dhash": "a43b8d25094747e1",
+          "file_sha256": "38be15b98c354eb36391ad5881b6850e7755932b64b02a3c40d36b8e04b921ac",
+          "captured_at": "2026-12-17T10:37:18"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -4971,11 +6220,38 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:05.224Z",
-      "updated_at": "2026-11-18T07:49:12.216Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": -3.8579444444,
       "lon": -32.4251111111,
       "wh_id": "1000",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20011201-8308b7c7/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1000_0002-1200-630-20120829105645-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 65266,
+          "sha256": "4de981e1dc1587cd3c99d015de9d6ddd266969bc58c6264d86bb83ceebc34e61",
+          "dhash": "276d6d62c0112180",
+          "file_sha256": "9c0ddcd26cd60070257d29bcaadd74c3ca87f2d004fc70e39b1fc022fb580d83",
+          "captured_at": "2026-12-17T10:37:16"
+        },
+        {
+          "file": "02.jpg",
+          "src": "/public/photos/case-20011201-8308b7c7/02.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/activity_504-384-216-20230125120643.webp",
+          "w": 384,
+          "h": 216,
+          "kind": "img",
+          "bytes": 12070,
+          "sha256": "763a67ace7506e6f895c46b3f46d3fd3581de2a3e2e939f155222ac91b09b6df",
+          "dhash": "c3c581523b373319",
+          "file_sha256": "3bc20a7257ff1a13c9de079f1b7ea77a694e31cf29c3b8c1c3e19ef785717910",
+          "captured_at": "2026-12-17T10:37:16"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -5007,11 +6283,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:03.491Z",
-      "updated_at": "2026-11-18T07:49:11.299Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 40.10972,
       "lon": 113.12222,
       "wh_id": "1039",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20011201-368fb27a/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1039_0001-1200-630-20090911101855-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 102414,
+          "sha256": "d3ff5b7cbc7c103b218cbe9e72e5ab285c3482f32fd126c11f74d8ed20f07825",
+          "dhash": "968e8b0bba939bb9",
+          "file_sha256": "0d21cf6456d22b54519d0a90d9873fb5ad1016f77ac80cb6f2178e6cbc89de02",
+          "captured_at": "2026-12-17T10:37:08"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -5043,11 +6333,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:06.533Z",
-      "updated_at": "2026-11-18T07:49:12.790Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 4,
       "lon": -56.5,
       "wh_id": "1017",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20001201-e2b6ee91/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1017_0001-1200-630-20090923174852-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 54040,
+          "sha256": "dd72095599f55eeb75bb42297a234998171332200b8955f2f2b55b06c950c544",
+          "dhash": "1dd933332bae0791",
+          "file_sha256": "017da3670c690728ef0238ceeecc8e1fadd16cf3cc95a4012629055b2c98ae9e",
+          "captured_at": "2026-12-17T10:38:12"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -5079,11 +6383,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:06.363Z",
-      "updated_at": "2026-11-18T07:49:12.742Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": -16.398353,
       "lon": -71.536777,
       "wh_id": "1016",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20001201-c71dd8b3/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1016_0014-1200-630-20251211170946-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 94948,
+          "sha256": "6d05dc25f57bd7829bad90f05710897c0531b3fa25f3580213b3d32f44870819",
+          "dhash": "776e676733632ba3",
+          "file_sha256": "142b0aa81e82bcc58c13b44c6de3e75e7356db7678d512c05bac51c963c84289",
+          "captured_at": "2026-12-17T10:38:09"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -5115,11 +6433,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:06.082Z",
-      "updated_at": "2026-11-18T07:49:12.619Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 4.13333,
       "lon": 114.91667,
       "wh_id": "1013",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20001201-069bd5e8/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1013_0004-1200-630-20160819171616-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 39560,
+          "sha256": "8b10086c37bd12edc15c303aa6cbda5b3443c8bc18d9495a218347f854295638",
+          "dhash": "0a0a2b2939392d2c",
+          "file_sha256": "6682ae9f1c8de7c854cdad555785e8e44a52472fd179188485cba2309d0bc2fe",
+          "captured_at": "2026-12-17T10:38:06"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -5151,11 +6483,51 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:05.965Z",
-      "updated_at": "2026-11-18T07:49:12.566Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 6.147,
       "lon": 116.642,
       "wh_id": "1012",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20001201-881db872/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1012_0001-1200-630-20151105122048-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 63542,
+          "sha256": "91caa0f0f1118566e4bb0435acaae25779fb903951c04db99b10ffe25f427aa6",
+          "dhash": "1a9b1b0b0b2b4316",
+          "file_sha256": "a88380a5996cf525e38d039d4109b2100df44074e93b19fe97a62c4e9fc5542f",
+          "captured_at": "2026-12-17T10:38:04"
+        },
+        {
+          "file": "02.jpg",
+          "src": "/public/photos/case-20001201-881db872/02.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/activity_543-384-216-20220302225120.webp",
+          "w": 384,
+          "h": 216,
+          "kind": "img",
+          "bytes": 12568,
+          "sha256": "b0c48297d48dbb2a12d835e6740f335d3db9560b399b66d4daecf16aec2706fa",
+          "dhash": "613225b4a2d68ccd",
+          "file_sha256": "576ca01e1103823567ef9bd29fb174340701cd81db3a036c3036169d3bce88c0",
+          "captured_at": "2026-12-17T10:38:04"
+        },
+        {
+          "file": "03.jpg",
+          "src": "/public/photos/case-20001201-881db872/03.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/activity_602-384-216-20220302174701.webp",
+          "w": 384,
+          "h": 216,
+          "kind": "img",
+          "bytes": 9536,
+          "sha256": "8b03ab9903625eaa9412b0219d446bbfda9550193d1d978be33a56ef90521342",
+          "dhash": "180a4c48094daca4",
+          "file_sha256": "6399e5135473d8efac09b860807cde09ad6c1f78a100c27dd72d72290cb2125f",
+          "captured_at": "2026-12-17T10:38:04"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -5187,11 +6559,38 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:05.862Z",
-      "updated_at": "2026-11-18T07:49:12.523Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 40.1586666667,
       "lon": 44.3246388889,
       "wh_id": "1011",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20001201-9d95c1fb/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1011_0023-1200-630-20241024163247-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 77592,
+          "sha256": "db98f26f08fb1ce7fb3b9e6b1c25e4a33a548cb6a69771cbf23c9578b871162e",
+          "dhash": "6f656949e9e9afad",
+          "file_sha256": "40f918ece23a589216ee0909e673da487ee5417c035296899cb4bcdd613bc8ca",
+          "captured_at": "2026-12-17T10:38:00"
+        },
+        {
+          "file": "02.jpg",
+          "src": "/public/photos/case-20001201-9d95c1fb/02.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/activity_904-384-216-20231003142518.webp",
+          "w": 384,
+          "h": 216,
+          "kind": "img",
+          "bytes": 24056,
+          "sha256": "cd998613d1657f9f486eb6cd1053e66a6e8c3aca9d7ce6dbd8ccad3b664c7d10",
+          "dhash": "56862657339a329b",
+          "file_sha256": "3548a5964528ff2f05d629da546d231a0a8f66b9f96f1aff5704b2d40d96940a",
+          "captured_at": "2026-12-17T10:38:00"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -5223,11 +6622,38 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:05.729Z",
-      "updated_at": "2026-11-18T07:49:12.491Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 17.0166666667,
       "lon": 54.05,
       "wh_id": "1010",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20001201-aba909b6/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1010_0001-1200-630-20151105152048-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 125256,
+          "sha256": "ab3d95ba172937a15e6313478703b3a0908b2615907afe3a4bbc1f8c0bc73c1d",
+          "dhash": "e2f2b8b532b4b4bc",
+          "file_sha256": "4c479abfe723ca38d44e19ef8fd8ee5587f2021744de856c41657e13cccddf05",
+          "captured_at": "2026-12-17T10:37:56"
+        },
+        {
+          "file": "02.jpg",
+          "src": "/public/photos/case-20001201-aba909b6/02.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/activity_1347-384-216-20230227093833.webp",
+          "w": 384,
+          "h": 216,
+          "kind": "img",
+          "bytes": 20466,
+          "sha256": "05da1024afdb91348ad20ed438109a3ace33bd7f0c00fb967993556cb70acc47",
+          "dhash": "032a025ee10e3d66",
+          "file_sha256": "bbbec5a5b4e3859e9b5eacb0f8e125eb620d0a9cc7abfa73eacf2ab2f1d45d23",
+          "captured_at": "2026-12-17T10:37:56"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -5259,11 +6685,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:05.626Z",
-      "updated_at": "2026-11-18T07:49:12.448Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 50.60603,
       "lon": 3.38926,
       "wh_id": "1009",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20001201-e802c933/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1009_0001-1200-630-20151104160049-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 99424,
+          "sha256": "12127cd265e73b14733180f394a4d47b36b79e6e11431b57f492d2e306534dd9",
+          "dhash": "b191a6a723839f58",
+          "file_sha256": "a1e87bed473a845feefbdc29dc5b6d741e1f4b0f90b31f758feb6f044cf4e15f",
+          "captured_at": "2026-12-17T10:37:52"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -5295,11 +6735,38 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:05.543Z",
-      "updated_at": "2026-11-18T07:49:12.410Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 20.011508,
       "lon": -75.630705,
       "wh_id": "1008",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20001201-5ddafc97/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1008_0012-1200-630-20151104164550-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 163556,
+          "sha256": "92dc9464e5dcda50cc4f83f14db351834ac4e69b2c5f60e03fb46fef9dcc11fc",
+          "dhash": "4f2f675f9f637f4f",
+          "file_sha256": "635b75dd5639541ee34ee49e6c214d014998d0477cb5ea11d9a51e4c5914e338",
+          "captured_at": "2026-12-17T10:37:50"
+        },
+        {
+          "file": "02.jpg",
+          "src": "/public/photos/case-20001201-5ddafc97/02.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/activity_42-384-216-20260917114328.webp",
+          "w": 384,
+          "h": 216,
+          "kind": "img",
+          "bytes": 9458,
+          "sha256": "d4ef0ad2250627afdd1cc4c19ff0cd49aa6518d2fcaf4bd6b9ee3689757ffcc6",
+          "dhash": "1f1b2d53111dc4e4",
+          "file_sha256": "8869c9ddefec7a148a47e5ac1166ba6132c12a8d85d87d60d7f14dc3d0d7311e",
+          "captured_at": "2026-12-17T10:37:50"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -5331,11 +6798,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:05.379Z",
-      "updated_at": "2026-11-18T07:49:12.310Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 50.4201134823,
       "lon": 3.9822689106,
       "wh_id": "1006",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20001201-2e17f8c2/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1006_0001-1200-630-20090924152659-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 57724,
+          "sha256": "357c37ff89fdefca5a249a2ab66e5ee1e085cb405978f9b79190b57f461bd110",
+          "dhash": "1c6e6e7e783d1757",
+          "file_sha256": "a5c7a0623bde8bc93a3a3ff44a8cbd3be8aaaa6b06a3a737163b9eec701e6057",
+          "captured_at": "2026-12-17T10:37:46"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -5367,11 +6848,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:05.291Z",
-      "updated_at": "2026-11-18T07:49:12.265Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 50.8242222222,
       "lon": 4.3556666667,
       "wh_id": "1005",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20001201-2b5962f6/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1005_0019-1200-630-20140707152639-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 56382,
+          "sha256": "7391ae61fbbe620103bceb3f8a0a5f4f561bd3b93994c17dec9e4537887dc809",
+          "dhash": "1e3e3e3e3e3a8a1a",
+          "file_sha256": "cf84bdaeef0db6d88c4cfdba16be6f97c7dc20a81b6038899b1ee774435dd709",
+          "captured_at": "2026-12-17T10:37:44"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -5403,11 +6898,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:03.457Z",
-      "updated_at": "2026-11-18T07:49:11.272Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 31.0166666667,
       "lon": 112.65,
       "wh_id": "1004",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20001201-933bf407/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1004_0012-1200-630-20241025104608-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 114084,
+          "sha256": "636a3416530036d62add6e8938c91b2da299d3462a559cb75497f52a280ae724",
+          "dhash": "0c34ad8f333b7169",
+          "file_sha256": "57ff53dcb13a9d42ec9d93d054e41f7665268ac6dedbc23266468f573a60e72c",
+          "captured_at": "2026-12-17T10:37:41"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -5439,11 +6948,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:03.413Z",
-      "updated_at": "2026-11-18T07:49:11.232Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 34.46666667,
       "lon": 112.4666667,
       "wh_id": "1003",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20001201-5f792dd7/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1003_0020-1200-630-20241025105035-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 131878,
+          "sha256": "4896301dc17448181dfa9a049d5cd2e65169cd42441f0a2dd45fffcd0876fe5c",
+          "dhash": "2d2f0beace8ece84",
+          "file_sha256": "83bddc43cc87f9e0357d3a54183a2db8da562311a3ec6093451d571f4ee34f76",
+          "captured_at": "2026-12-17T10:37:39"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -5475,11 +6998,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:03.378Z",
-      "updated_at": "2026-11-18T07:49:11.205Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 29.9044444444,
       "lon": 117.9875,
       "wh_id": "1002",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20001201-87820454/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1002_0019-1200-630-20241025102246-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 106832,
+          "sha256": "4075bc7a93519bc7bcec9c07eece24ee5fc919494036fce574659be46921481c",
+          "dhash": "1327435a4b371607",
+          "file_sha256": "8932d6ef11a64890eb7a934e6d9bd3912b4cfe83022691c0d76ac8b94d7a7fc5",
+          "captured_at": "2026-12-17T10:37:36"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -5511,11 +7048,24 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:03.141Z",
-      "updated_at": "2026-11-18T07:49:11.179Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 31.00167,
       "lon": 103.60528,
       "wh_id": "1001",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-20001201-37ab2e24/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_1001_0019-1200-630-20241025105710-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 140916,
+          "sha256": "33f8d569655659db193ae40d92216626732a890f5a4b0e8c2456e753cd329fb5",
+          "dhash": "0923130f8fad2d0f",
+          "captured_at": "2026-12-03T11:24:47"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -5547,11 +7097,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:06.721Z",
-      "updated_at": "2026-11-18T07:49:12.907Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 35.81844,
       "lon": 4.78684,
       "wh_id": "102",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-19801201-ae2b5bb6/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_0102_0001-1200-630-20130925184001-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 82920,
+          "sha256": "41e5582e692a590ac15b62ed1be94dfc20f9d7404ae0674d4f73f02cbd8c26a2",
+          "dhash": "736f3373b25e73ea",
+          "file_sha256": "fc96ae64f4e36404038fcf13a84f5016d6b2eec7bab04a868fcb99ac7f12d484",
+          "captured_at": "2026-12-17T10:38:18"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -5583,11 +7147,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:05.182Z",
-      "updated_at": "2026-11-18T07:49:12.173Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 43.133,
       "lon": 19.0166,
       "wh_id": "100",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-19801201-e712f4fc/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_0100_0023-1200-630-20250901103854-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 44116,
+          "sha256": "42d354843f74e75a3a68bc2febb15212afb27e89bfb9edb04439610ef2443f62",
+          "dhash": "8ceed4f1c674c000",
+          "file_sha256": "b83690475c63ed43e8aec9b60bbd26815ce331df12acf8d69aa9479e75f869c3",
+          "captured_at": "2026-12-17T10:38:16"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -5619,11 +7197,25 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:05.132Z",
-      "updated_at": "2026-11-18T07:49:12.125Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": 11.10006,
       "lon": 40.57939,
       "wh_id": "10",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-19801201-b97b6e19/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_0010_0001-1200-630-20250109111729-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 125130,
+          "sha256": "a21a364aed58dec9791b25e8269c82436596391a944da72336c8b5018f78a45e",
+          "dhash": "a92175332383ad0b",
+          "file_sha256": "44a49615ff026ec205121d899cdb8a3e5fef8b09e870d0766ba26ac72b820953",
+          "captured_at": "2026-12-17T10:38:14"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -5655,11 +7247,51 @@
       "visibility": "public",
       "author": "",
       "created_at": "2026-11-18T07:44:05.065Z",
-      "updated_at": "2026-11-18T07:49:12.073Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": -0.68986,
       "lon": -90.501319,
       "wh_id": "1",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-19781201-2af0b2b3/01.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/site_0001_0002-1200-630-20151104133031-q70.webp",
+          "w": 1200,
+          "h": 630,
+          "kind": "og",
+          "bytes": 37346,
+          "sha256": "61f43275f607c61de87c8e761e879e933d3c17ae84020d8be854228661b0a300",
+          "dhash": "0b0f03114905070d",
+          "file_sha256": "9b82f4bc76b1aa11fa003ff38c0689b1d8e43158be75b6a7a275e4914598a704",
+          "captured_at": "2026-12-17T10:38:24"
+        },
+        {
+          "file": "02.jpg",
+          "src": "/public/photos/case-19781201-2af0b2b3/02.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/activity_615-384-216-20220302175444.webp",
+          "w": 384,
+          "h": 216,
+          "kind": "img",
+          "bytes": 22666,
+          "sha256": "cd2a7d33a1b9804aa0ffeef9ae6bd965833f8cc54d01bb990766f353b7112f13",
+          "dhash": "74dc0cced6b664b6",
+          "file_sha256": "461085408c49716d51717dbdefc4be09c40708d89d3ef56ec9e19454167ce05d",
+          "captured_at": "2026-12-17T10:38:24"
+        },
+        {
+          "file": "03.jpg",
+          "src": "/public/photos/case-19781201-2af0b2b3/03.jpg",
+          "orig": "https://whc.unesco.org/uploads/thumbs/event_1468-384-216-20200210151216.webp",
+          "w": 384,
+          "h": 216,
+          "kind": "img",
+          "bytes": 8056,
+          "sha256": "c0ac1953dc914bca39117728e5b2e71b9630904a13e291a573b93101abce04cc",
+          "dhash": "1c254211410f1a73",
+          "file_sha256": "3d3a1a5dac19fcdc4ce1ab68efb3c0cc6f21fdb2be3a40e6e05b8ad59b0303bc",
+          "captured_at": "2026-12-17T10:38:24"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -5694,11 +7326,90 @@
       "visibility": "public",
       "author": "种子导入",
       "created_at": "2026-12-02T03:44:50.230Z",
-      "updated_at": "2026-12-02T05:17:21.722Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": null,
       "lon": null,
       "wh_id": "",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-nodate-11761a6e/01.jpg",
+          "orig": "https://www.hessen-agentur.de/images/4by5/400/salzmann-areal-kassel-bettenhausen-171-2400-1600.jpg",
+          "w": 400,
+          "h": 500,
+          "kind": "img",
+          "bytes": 52974,
+          "sha256": "9f399b815429739b7917e612c80155a2e570d2ae13b8678d4fe65cfaa98fde06",
+          "dhash": "8b83c6cc722a7262",
+          "file_sha256": "3e6786e824af7327d654799203f11c4ffc2221d486a76c6cc7a983ce5a17e184",
+          "captured_at": "2026-12-17T10:38:52"
+        },
+        {
+          "file": "02.jpg",
+          "src": "/public/photos/case-nodate-11761a6e/02.jpg",
+          "orig": "https://www.hessen-agentur.de/images/3by2/ehemaliger-hochbunker-agathof-kassel-198-2400-1600.jpg",
+          "w": 2400,
+          "h": 1600,
+          "kind": "img",
+          "bytes": 1159948,
+          "sha256": "8377262d607753c76a158aaa7197513fec11e5f99f9d6711037efd6cf0343fcf",
+          "dhash": "45dd2c8cb8752cbd",
+          "file_sha256": "c65076647c8a8f00034af28ada16f9891905ec77754e4fee1a417ffa63bbac77",
+          "captured_at": "2026-12-17T10:38:52"
+        },
+        {
+          "file": "03.jpg",
+          "src": "/public/photos/case-nodate-11761a6e/03.jpg",
+          "orig": "https://www.hessen-agentur.de/images/3by2/ehemalige-engelapotheke-homberg-efze-netzwerkveranstaltung-1600-2400.jpg",
+          "w": 2400,
+          "h": 1600,
+          "kind": "img",
+          "bytes": 462641,
+          "sha256": "c97f3be7d116e3450f05e7030028b279e48f45e3cae5044f48a6ff2a7b4f91a4",
+          "dhash": "bd6fbb83b9b8e4a0",
+          "file_sha256": "eb7713fa67f62ac567a682959921b3ff40ffe73fb27a781ac9bdbef224697818",
+          "captured_at": "2026-12-17T10:38:52"
+        },
+        {
+          "file": "04.jpg",
+          "src": "/public/photos/case-nodate-11761a6e/04.jpg",
+          "orig": "https://www.hessen-agentur.de/images/3by2/ehemaliges-hallenbad-ost-kassel-kongress-26-2400-1600.jpg",
+          "w": 2400,
+          "h": 1600,
+          "kind": "img",
+          "bytes": 744036,
+          "sha256": "23a65f8aa927632be26d1f0bd0f45bb1166468d970a0b7898befdda81cb508d5",
+          "dhash": "480a53b1c8cb5626",
+          "file_sha256": "3cbbf289df2b6e4ad168d31fb1eac6eaf75348dfabd93186263907f2b59124b6",
+          "captured_at": "2026-12-17T10:38:52"
+        },
+        {
+          "file": "05.jpg",
+          "src": "/public/photos/case-nodate-11761a6e/05.jpg",
+          "orig": "https://www.hessen-agentur.de/images/3by2/ehemaliges-hallenbad-ost-kassel-kongress-70-2400-1600.jpg",
+          "w": 2400,
+          "h": 1600,
+          "kind": "img",
+          "bytes": 758816,
+          "sha256": "1614c0750cc87801964c4762328a1fa5b6b71ca91d2def291f6aa1142b5dff9d",
+          "dhash": "637b71353959651e",
+          "file_sha256": "9668190e9be2dc34b52810647390415c651a032b0663163ad5bf956f71b0201c",
+          "captured_at": "2026-12-17T10:38:52"
+        },
+        {
+          "file": "06.jpg",
+          "src": "/public/photos/case-nodate-11761a6e/06.jpg",
+          "orig": "https://www.hessen-agentur.de/images/3by2/ehemaliges-hallenbad-ost-kassel-kongress-122-2400-1600.jpg",
+          "w": 2400,
+          "h": 1600,
+          "kind": "img",
+          "bytes": 753233,
+          "sha256": "34514624d9888d80b098304524a7295a62c18bf4807a6a4bba030224873d17a0",
+          "dhash": "cca1a28199c6c2e9",
+          "file_sha256": "dcd002059c9e3bf9c9bacc05d43a72b726a15412a89b4672afff494120659962",
+          "captured_at": "2026-12-17T10:38:52"
+        }
+      ],
       "type_label": "案例"
     },
     {
@@ -5733,11 +7444,90 @@
       "visibility": "public",
       "author": "种子导入",
       "created_at": "2026-12-02T03:44:49.766Z",
-      "updated_at": "2026-12-02T05:17:21.376Z",
+      "updated_at": "2026-12-17T07:41:53.309Z",
       "lat": null,
       "lon": null,
       "wh_id": "",
-      "photos": [],
+      "photos": [
+        {
+          "file": "01.jpg",
+          "src": "/public/photos/case-nodate-e99cf35a/01.jpg",
+          "orig": "https://cdn.prod.website-files.com/65e7fe03df078ced9b52142e/65f99c63e89dff5faf071b67_Adaptive%20Reuse.jpg",
+          "w": 2000,
+          "h": 1500,
+          "kind": "og",
+          "bytes": 521681,
+          "sha256": "3005bdc40a91f525c6071b952e24883fad6982742530e0b03027b3f3b9308172",
+          "dhash": "94300a00b451b81b",
+          "file_sha256": "9ece52df9fb44a2d59383ffd6905b751f6b6b8c0f18ee40a16a5ff82f2b162e2",
+          "captured_at": "2026-12-17T10:38:34"
+        },
+        {
+          "file": "02.jpg",
+          "src": "/public/photos/case-nodate-e99cf35a/02.jpg",
+          "orig": "https://cdn.prod.website-files.com/65e5c84a27235a927d8ba645/65e66d93703195c78b6b2e9b_Where-is-the-north-2048x614.png",
+          "w": 2048,
+          "h": 614,
+          "kind": "img",
+          "bytes": 33631,
+          "sha256": "7bee39ae423503eb1642596f74d060cfdb7a799bda55f1ec9b1c970a2d2102ba",
+          "dhash": "646e26202404bcac",
+          "file_sha256": "62ee05dff261592617ef2cda7cd31545a7440e0e751c826da4e48ebf6aa4f586",
+          "captured_at": "2026-12-17T10:38:34"
+        },
+        {
+          "file": "03.jpg",
+          "src": "/public/photos/case-nodate-e99cf35a/03.jpg",
+          "orig": "https://cdn.prod.website-files.com/65e7fe03df078ced9b52142e/65f998af826a9f745c92dcbe_38.jpg",
+          "w": 2300,
+          "h": 1533,
+          "kind": "img",
+          "bytes": 1891203,
+          "sha256": "38ea89f8a25d59905440141d92f7f3961a50e204bdf3f84a26773662d8937a10",
+          "dhash": "edf7b21b97d6d49a",
+          "file_sha256": "06a4eee4d9748c5259107c17ec07d7aaba2519d426242939a58a85c01b3a36c5",
+          "captured_at": "2026-12-17T10:38:34"
+        },
+        {
+          "file": "04.jpg",
+          "src": "/public/photos/case-nodate-e99cf35a/04.jpg",
+          "orig": "https://cdn.prod.website-files.com/65e7fe03df078ced9b52142e/65f9993b4f113147308da520_40.jpg",
+          "w": 1800,
+          "h": 2168,
+          "kind": "img",
+          "bytes": 999456,
+          "sha256": "f33454e53e418510147ba5335e4d407f422516e4e3e31a1410cdffdaac9e83cf",
+          "dhash": "0050c1c3cb9b87a2",
+          "file_sha256": "c520aea05a3ace866f1f6129680082339afe7ce7ac5fc2908e337ba04c2f617a",
+          "captured_at": "2026-12-17T10:38:34"
+        },
+        {
+          "file": "05.jpg",
+          "src": "/public/photos/case-nodate-e99cf35a/05.jpg",
+          "orig": "https://cdn.prod.website-files.com/65e7fe03df078ced9b52142e/65f999a84f113147308e2dc2_41.jpg",
+          "w": 528,
+          "h": 396,
+          "kind": "img",
+          "bytes": 79733,
+          "sha256": "f69d3d01f091d05147b74c584cc2ed3414f1906c733612481bfc89907f52bcfb",
+          "dhash": "cf1f03b551ba1b6b",
+          "file_sha256": "a7c92b4abf0e24caf0122ac7f0a4cc66366f5bad732a1ba0021f98bb90444e2b",
+          "captured_at": "2026-12-17T10:38:34"
+        },
+        {
+          "file": "06.jpg",
+          "src": "/public/photos/case-nodate-e99cf35a/06.jpg",
+          "orig": "https://cdn.prod.website-files.com/65e7fe03df078ced9b52142e/65f99a122ec40b2858ee3318_42.jpg",
+          "w": 1200,
+          "h": 630,
+          "kind": "img",
+          "bytes": 157323,
+          "sha256": "75604590ce0dd85a8927ff2a40038f806c1444ea1da8740fa08ce2e9101f40a6",
+          "dhash": "c7e1580e46a39a5c",
+          "file_sha256": "43b89d2a4c807addfe9846bdf980b7534913c00d392fb2173b8742aa4f60e70f",
+          "captured_at": "2026-12-17T10:38:34"
+        }
+      ],
       "type_label": "案例"
     },
     {
