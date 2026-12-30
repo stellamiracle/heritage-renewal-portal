@@ -5385,18 +5385,27 @@
   "title": "广州T.I.T创意园：广州纺织机械厂旧址的微改造与互联网产业集聚",
   "source_url": "https://www.haizhu.gov.cn/hzdt/ztlm/tzhz/rjhj/lyjd/yxdk/content/mpost_9180403.html",
   "source_name": "广州市海珠区人民政府门户网站",
-  "photos": [],
+  "photos": [
+   {
+    "file": "01.jpg",
+    "src": "/public/photos/case-20250820-fba18545/01.jpg",
+    "orig": "https://commons.wikimedia.org/wiki/File:T._I._T._Creative_Industry_Zone.jpg",
+    "w": 1400,
+    "h": 788,
+    "credit": "PQ77wd / Wikimedia Commons",
+    "license": "CC BY-SA 4.0"
+   }
+  ],
   "discovered": {
-   "candidates": 15,
-   "after_filter": 11,
+   "candidates": 1,
+   "after_filter": 1,
    "browser": false,
    "browser_why": "",
-   "api": "no-api",
-   "how": "net:200",
-   "profile": "gov.cn",
-   "at": "2026-12-29T22:13:49"
-  },
-  "note": "no-usable-image"
+   "api": "commons-api",
+   "how": "manual:wikimedia-commons",
+   "profile": "commons.wikimedia.org",
+   "at": "2026-12-30T18:27:35"
+  }
  },
  "case-20240612-c9dbab2f": {
   "slug": "case-20240612-c9dbab2f",

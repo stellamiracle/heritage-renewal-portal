@@ -98,7 +98,8 @@
       var onerr = (e.type === 'news' || degrade) ? ' onerror="this.parentNode.remove()"' : '';
       return '<figure class="card-fig card-fig-photo' + (extraCls ? ' ' + extraCls : '') + '"><img src="../' + String(p0.src).replace(/^\//, '') +
         '" alt="' + esc(e.title) + ' ' + lbl + '（来源发布方）" loading="lazy"' + onerr + '><figcaption>' + lbl + ' · 来源：' +
-        esc(e.source_name || '原发布方') + '</figcaption></figure>';
+        esc(p0.credit || e.source_name || '原发布方') + (p0.license ? ' · 许可：' + esc(p0.license) : '') +
+        '</figcaption></figure>';
     }
     return '';
   }
